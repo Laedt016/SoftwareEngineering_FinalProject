@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../presenters/job_posting_presenter.dart';
+import '../presenters/job_presenter.dart';
 import '../widgets/add_fab.dart';
 
 class CourseListScreen extends StatefulWidget {
@@ -10,17 +10,17 @@ class CourseListScreen extends StatefulWidget {
 }
 
 class _CourseListScreenState extends State<CourseListScreen> {
-    final JobPostingPresenter presenter = JobPostingPresenter();
+    final JobPresenter presenter = JobPresenter();
     bool _isLoading = true;
 
     @override
     void initState() {
         super.initState();
-        _loadJobPostings();
+        _loadJobs();
     }
 
-    Future<void> _loadJobPostings() async {
-        await presenter.loadJobPostings();
+    Future<void> _loadJobs() async {
+        await presenter.loadJobs();
         setState(() => _isLoading = false);
     }
 
@@ -53,7 +53,7 @@ class _CourseListScreenState extends State<CourseListScreen> {
                         TextButton(
                             onPressed: () async {
                                 if(jobTitle.trim().isNotEmpty) {
-                                    await presenter.addJobPosting(companyName ?? '', 0.0, jobTitle.trim(), '', 0, 0.0, 0.0, '');
+                                    await presenter.addJob(companyName ?? '', 0.0, jobTitle.trim(), '', 0, 0.0, 0.0, '');
                                     setState(() {});
                                     Navigator.pop(context);
                                 }
@@ -68,7 +68,7 @@ class _CourseListScreenState extends State<CourseListScreen> {
 
     @override
     Widget build (BuildContext context) {
-        final jobs = presenter.jobPostings;
+        final jobs = presenter.jobs;
 
         return Scaffold(
             appBar: AppBar(title: const Text('Jobs')),

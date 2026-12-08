@@ -1,0 +1,732 @@
+Company Name,Average rating of the company as provided by Glassdoor,Job Title,Location,Days since the job was posted or upated(31=30+),Salary low end($K),Salary high end($K),Salary Estimate Source
+ViewSoft,4.8,Software Engineer,"Manassas, VA",8,68,94 ,Glassdoor
+Workiva,4.3,Software Support Engineer,Remote,2,61,104 ,Employer
+"Garmin International, Inc.",3.9,C# Software Engineer,"Cary, NC",2,95,118 ,Glassdoor
+Snapchat,3.5,"Software Engineer, Fullstack, 1+ Years of Experience","Los Angeles, CA",2,97,145 ,Employer
+Vitesco Technologies Group AG,3.1,Software Engineer,"Seguin, TX",2,85,108 ,Glassdoor
+Spotify,3.9,Backend Engineer II,"New York, NY",1,123,175 ,Employer
+Infor,4,Associate Software Engineer,"Alpharetta, GA",7,77,94 ,Glassdoor
+Amerisoft Corporation,5,Software Developers,"Farmington Hills, MI",31,71,100 ,Glassdoor
+WHOOP,3.3,"Software Engineer II (Backend, Health)","Boston, MA",10,94,148 ,Glassdoor
+PFF,4.2,Sr. Software Engineer,Remote,1,147,189 ,Employer
+Salesforce,4.1,MTS Software Engineer,"San Francisco, CA",5,90,113 ,Employer
+"HealthMine Services, Inc.",3.8,Software Engineer,Remote,1,54,79 ,Glassdoor
+Honeywell,4.1,Software Engineer I,"Aguadilla, PR",2,91,135 ,Glassdoor
+Legrand AV,3.7,Software Engineer,Minneapolis-Saint Paul,2,70,135 ,Employer
+Athenahealth,4,"Software Engineer, athenaCollector – RCM Rules","Boston, MA",2,192,288 ,Employer
+Amex,4.1,Java Engineer,"Plantation, FL",6,100,125 ,Employer
+SOFT LABS NA,5,Entry Level to Senior Level Software Developers,"Northborough, MA",31,85,127 ,Glassdoor
+Snapchat,3.5,"Software Engineer, C++","Los Angeles, CA",2,69,109 ,Glassdoor
+Hertz,3.2,Software Engineer,"Seattle, WA",2,124,234 ,Employer
+"7-Eleven, Inc.",3.4,Software Engineer,"Irving, TX",1,85,150 ,Employer
+"Summit Technologies, Inc.",4.2,Software Engineer,"Springfield, MA",10,48,89 ,Glassdoor
+Adobe,2.9,Software Development Engineer,"San Jose, CA",10,66,97 ,Glassdoor
+The MITRE Corporation,4,Associate Software Engineer,"Bedford, MA",2,108,199 ,Employer
+Boston Children's Hospital,4.1,Software Engineer - HA (Hybrid),"Boston, MA",31,102,173 ,Employer
+Amex,3.2,Engineer - React/JavaScript,"Sunrise, FL",5,124,142 ,Employer
+Ahold Delhaize USA,4,Software Engineer - Martech,"Carlisle, PA",2,94,133 ,Glassdoor
+Artera Technologies,4.2,Software Engineers,"Annapolis Junction, MD",6,70,116 ,Glassdoor
+Adobe,4.3,Software Engineer,"Lehi, UT",13,142,178 ,Employer
+Workiva,3.5,Senior Software Engineer,Remote,3,87,135 ,Employer
+Samsung Electronics,3.4,Software Engineer,"Mountain View, CA",2,77,182 ,Employer
+IPG Photonics,3.7,Software Engineer,"Oxford, MA",4,101,144 ,Glassdoor
+Crafty,3.3,Software Engineer,"Chicago, IL",2,101,168 ,Employer
+"Crunchyroll, LLC",4.2,"Software Engineer III, Payments","San Francisco, CA",13,74,118 ,Glassdoor
+LEGO,3.9,Backend Software Engineer,"Irvine, CA",9,100,200 ,Employer
+Principal Financial Group,4.1,Experienced Software Engineer,"Des Moines, IA",2,51,78 ,Glassdoor
+INTEL,3.4,Security Software Engineer,"Phoenix, AZ",22,71,237 ,Employer
+Hasbro,4.4,"Software Engineer, Unreal Engine","Renton, WA",18,87,116 ,Glassdoor
+Software Engineering Institute,4.2,Software Engineer,"Pittsburgh, PA",31,116,184 ,Employer
+University of Dayton,4.4,Associate Software Engineer,"Dayton, OH",2,75,103 ,Glassdoor
+MIT,3.7,Software Developer,"Cambridge, MA",17,155,221 ,Employer
+Amazon.com Services LLC,5,Software Dev Engineer - Computer Science,"Seattle, WA",2,112,165 ,Employer
+DaqScribe Solutions,3.9,Jr. Software Engineer,United States,10,73,109 ,Glassdoor
+West Virginia University,4.5,Software Engineer - Libraries,"Morgantown, WV",4,120,150 ,Employer
+Noblis,2,Software Engineer (All Levels),"Chantilly, VA",1,77,87 ,Employer
+eimagine,3.5,Software Engineer,United States,31,65,90 ,Employer
+CSL SOFTWARE SOLUTIONS,4.1,Software/Database Developer,"Burlington, VT",18,74,101 ,Glassdoor
+Chewy,3.8,Software Engineer II,"Bellevue, WA",2,74,111 ,Glassdoor
+ERPA,4.3,Software Test Engineer,"Dublin, OH",2,147,186 ,Employer
+Afterpay,4.1,"Software Engineer, Incentive","Seattle, WA",3,129,174 ,Glassdoor
+Harvard University,5,Software Engineer,"Boston, MA",31,89,125 ,Glassdoor
+Brooks Automation,3,Software Development Engineer,"Fremont, CA",4,165,190 ,Employer
+DLRdmv,3.5,Software Engineer,"Dallas, TX",2,110,160 ,Employer
+Movius Interactive Corporation,3.3,Software Engineer- Frontend,"Fremont, CA",1,61,110 ,Glassdoor
+State Street,3.7,Software Engineer,"Burlington, MA",3,94,154 ,Employer
+"Sonalysts, Inc.",3.8,Junior Software Engineer,"Waterford, CT",1,75,115 ,Employer
+"Preco, LLC",3.6,Software Engineer,"Somerset, WI",4,62,106 ,Glassdoor
+HealthStream,3.6,Software Developer,"Nashville, TN",10,72,118 ,Glassdoor
+Aptiv plc,4,Software Engineer,"Troy, MI",31,75,118 ,Glassdoor
+Zipongo,3.8,Software Engineer - Epic Integrations,Remote,31,98,137 ,Glassdoor
+Snowflake,3.7,Software Engineer - Snowpark,"Bellevue, WA",2,113,150 ,Employer
+Staffed4U,4.2,Software Engineer (Level 0 - Level II),"Annapolis Junction, MD",10,110,140 ,Employer
+Honeycomb.io,4.2,Midlevel Site Reliability Engineer,United States,10,141,179 ,Employer
+Topaz Labs,3.8,"Software Engineer, Infrastructure","Dallas, TX",8,77,136 ,Glassdoor
+WEG Electric Corp,4.3,Software Engineer - Wind,"Barre, VT",6,80 ,80 ,Employer
+Brown and Caldwell,4.3,Software Engineer,"Atlanta, GA",3,79,126 ,Glassdoor
+Vertafore,3.7,Software Engineer II,"Melville, NY",2,87,119 ,Glassdoor
+"Aerodyne Industries, LLC",3.1,Simulation Software Engineer (ADV00095I),"Kennedy Sp Ct, FL",1,72,94 ,Glassdoor
+KAIROS Inc,3.5,Software Engineer,"Dahlgren, VA",16,6,7 ,Employer
+Topaz Labs,3.7,Senior Software Engineer - Photo AI,"Dallas, TX",31,68,106 ,Glassdoor
+S3,3.8,Software Engineer- 826245,"Stennis Space Center, MS",20,56,88 ,Glassdoor
+"J. Paul Getty Trust, The",4.1,Software Engineer Sr,"Los Angeles, CA",31,72,113 ,Glassdoor
+Topaz Labs,3.4,Software Engineer - ML Performance / HPC,"Dallas, TX",31,90,119 ,Glassdoor
+Rover.com,3.2,"Senior Software Engineer, Orders Team","Seattle, WA",25,101,135 ,Glassdoor
+University of Oregon,3.8,Research Software Engineer,"Eugene, OR",2,155,180 ,Employer
+dōTERRA International,4,Software Engineer II,Utah,12,85,114 ,Glassdoor
+AHU Technologies,4.6,Software Engineer,"Newark, DE",12,130,160 ,Employer
+ALSTOM,3.4,Software Engineer,"Pittsburgh, PA",2,160,250 ,Employer
+Jack Henry & Associates,2.9,Software Release Engineer,United States,8,100 ,100 ,Employer
+ISPA Technology,3,Junior Software Systems Engineer,"Washington, DC",23,120,150 ,Employer
+"Universal Health Services, Inc. - Corporate Office",3.4,Associate Software Engineer - Data Analytics,"King of Prussia, PA",31,96,146 ,Glassdoor
+Relias,3.8,Associate Software Engineer,"Morrisville, NC",4,107,144 ,Glassdoor
+Tickrs Clearing,3.1,Software Engineer,"Irvine, CA",2,138,189 ,Glassdoor
+CTC Group,4.8,Software Engineer,"Fort Meade, MD",31,78,118 ,Glassdoor
+GoTab Inc,3.5,Jr. Deployment Engineer,"Arlington, VA",10,113,139 ,Glassdoor
+CSX,3.8,Software Engineer II - Service Now,"Jacksonville, FL",23,70,109 ,Glassdoor
+Synergy ECP,4.4,Junior Software Engineer,"Fort Meade, MD",2,73,117 ,Glassdoor
+M&T Bank,5,Software Engineer III,"Wilmington, DE",31,62,107 ,Glassdoor
+Cardlytics,5,Software Engineer III,"Menlo Park, CA",18,124,169 ,Glassdoor
+"Stefanini, Inc",3.8,AWS Cloud Engineer,"Richmond, VA",1,96,117 ,Employer
+Innovative Systems,3.8,C Software Engineer,"Pittsburgh, PA",9,84,140 ,Glassdoor
+Parabola,3.8,"Software Engineer, Full Stack",United States,8,66,94 ,Glassdoor
+Vibrint,3.5,Software Engineer I (Python Developer),United States,11,70,120 ,Employer
+Millennium Management,4.2,Front End Engineer,United States,4,78,126 ,Employer
+Sagitec,3.9,Software Engineer,"Saint Paul, MN",2,165,209 ,Employer
+Innovien Solutions,3.3,Sr. Software Engineer,"Atlanta, GA",6,116,150 ,Employer
+Ocean Power Technologies Inc,3.8,Software Engineer,United States,2,107,192 ,Employer
+Riverside Research Institute,4.8,Software Engineer,"Fairborn, OH",3,79,120 ,Glassdoor
+Staffed4U,5,Java Software Engineer,"Annapolis Junction, MD",31,94,153 ,Employer
+Uber Freight,5,Software Engineer II,"Chicago, IL",1,84,129 ,Glassdoor
+Snowflake,4.1,Software Engineer - Database Engineering,"Bellevue, WA",4,82,129 ,Glassdoor
+Likewize,4,Jr DevOps Engineer,"Dallas, TX",2,61,104 ,Glassdoor
+MassMutual Ascend,4,Senior Software Engineer II,"Cincinnati, OH",19,182,244 ,Employer
+Washington DC government,4.7,React Developer,Remote,2,96,116 ,Employer
+AnaVation,3.7,Software Developer,"Quantico, VA",3,68,136 ,Employer
+3R Info,3.9,Software Engineer,"Canton, MI",31,93,132 ,Glassdoor
+Strategic Mission Elements,3.5,Software Developer (TypeScript/JavaScript),"Chantilly, VA",26,77,125 ,Glassdoor
+"IPSecure, Inc.",3.9,Senior Software Engineer,"Patrick AFB, FL",4,52,200 ,Employer
+RELX,3.2,Software Engineer II,Georgia,2,81,118 ,Glassdoor
+Solventum,3.6,Software Engineer - Front-end (Solventum),"Maplewood, MN",3,128,192 ,Employer
+Focus Technology Solutions Inc,3,Cloud Engineer,"Boston, MA",4,150,225 ,Employer
+"Adams, Inc.",3.2,Software Engineer,Tennessee,4,85,120 ,Employer
+CPS Insurance Services,3.4,Junior Software Developer,"Phoenix, AZ",1,192,245 ,Employer
+Cephas,3.1,Software Engineer,"Melbourne, FL",4,114,182 ,Employer
+Chubb,3.4,Software Engineer - Java Springboot (DT),"Whitehouse Station, NJ",3,102,134 ,Glassdoor
+Uber Freight,3.6,Software Engineer III - Mobile (Multiple Openings),"San Francisco, CA",9,101,160 ,Employer
+Consumers Energy,4.8,Assoc Software Engineer,"Jackson, MI",6,90,124 ,Glassdoor
+U.S. Bank National Association,3.4,Senior Software Engineer,"Hopkins, MN",1,88,128 ,Glassdoor
+MedImpact Healthcare Systems,3.5,Software Engineer IV,"San Diego, CA",31,83,131 ,Glassdoor
+IMC Financial Markets,3.1,Graduate Software Engineer,"Chicago, IL",17,70,90 ,Employer
+Truveta,4,Software Engineer - Normalization,"Seattle, WA",3,164,182 ,Employer
+"Signature Science, LLC",4.2,Software Engineer,"Egg Harbor Township, NJ",23,73,92 ,Employer
+JYG Innovations,4.1,Web Developers,"Frederick, MD",2,108,200 ,Employer
+Vensit,3.5,Software Engineer,"Sayreville, NJ",31,123,160 ,Glassdoor
+Independent Software,3.9,Software Engineer - Apprentice,United States,17,112,141 ,Glassdoor
+"Visionist, Inc.",3.5,Junior Software Engineer,"Fort Meade, MD",10,101,160 ,Employer
+NCR,3.1,Software Dev Ops Engineer II,Indiana,3,69,143 ,Employer
+Clearwater Analytics,3.6,Senior Software Development Engineer,"Seattle, WA",9,120,140 ,Employer
+"Technical Intelligence Solutions, LLC",3,Software Engineer,"Crystal City, VA",2,68,120 ,Glassdoor
+CVS Health,3.8,Associate Software Development Engineer - Colleague Experience,"Woonsocket, RI",29,104,136 ,Glassdoor
+"Delta Defense, LLC",3.9,"Associate Engineer, Analytics","West Bend, WI",2,82,115 ,Glassdoor
+Koalafi,3.2,Backend Software Engineer,"Richmond, VA",13,161,239 ,Employer
+INTEL,4.1,AI Research Engineer,Arizona,17,107,150 ,Employer
+No.Inc,5,Software Engineer,"Baltimore, MD",5,91,122 ,Glassdoor
+f5,3.5,Software Engineer III,"Seattle, WA",31,103,144 ,Glassdoor
+Arcadia Science,3.3,"Software Engineer, Product","Berkeley, CA",6,80,100 ,Employer
+Artint Knowledge Tech,3.5,Firmware (Linux) Dev I,Remote,5,100,128 ,Employer
+Castellum Inc,4.1,Software Engineer,"Patuxent River, MD",31,90,180 ,Employer
+Instacart,3.7,"Senior Software Engineer, Core Experiences",Remote,12,110,130 ,Employer
+WALGREENS,4.4,Software Engineer (RxR),"Deerfield, IL",1,76,121 ,Glassdoor
+Duquesne Light,3.6,Software Engineer III,"Pittsburgh, PA",16,88,111 ,Employer
+Super Micro Computer,3,Software Engineer,"San Jose, CA",31,73,116 ,Glassdoor
+UCare,4.4,Software Engineer Senior â€“ Azure,"Minneapolis, MN",19,182,273 ,Employer
+CyberCore Technologies,2.6,Software Engineer 0,"Annapolis Junction, MD",9,85,113 ,Glassdoor
+CoinFlip,3.5,AWS DevOps Engineer,"Chicago, IL",25,65,95 ,Employer
+BI Labs,4.1,SOFTWARE DEVELOPERS (021),"Plainsboro, NJ",31,109,168 ,Employer
+Sahbi Systems,4.1,Software Engineers,Alabama,18,80,99 ,Glassdoor
+Cultura Technologies Inc,4.4,Sr Software Engineer,Remote,1,104,153 ,Glassdoor
+Excelacom,4,DevOps Engineer,"Denver, CO",3,78,129 ,Glassdoor
+Cityblock Health,4.1,Senior Software Engineer,New York State,9,82,118 ,Glassdoor
+Rocket Software,4.3,Machine Learning Software Engineer,Massachusetts,3,138,294 ,Employer
+Huntington Ingalls Industries Inc.,3.3,Software Engineer (Hybrid) - 19943,"Columbia, MD",11,136,187 ,Glassdoor
+Intuitive Machines LLC,3.8,Research Software Engineer,"Houston, TX",10,295,440 ,Employer
+Equifax,4.4,Software Engineer - Career,"Alpharetta, GA",3,95,146 ,Glassdoor
+Super Micro Computer,4,Software Engineer,"San Jose, CA",19,117,161 ,Employer
+Akamai,4,Software Engineer - Remote,United States,9,173 ,173 ,Employer
+Blockit Now Inc,3.8,Elixir Software Engineer,"McKinney, TX",5,175,250 ,Employer
+TENICA and Associates LLC,4.1,Software Systems Engineer TS/SCI CI poly,"Las Cruces, NM",5,55,140 ,Employer
+Arch Capital Group Ltd.,3.9,Software Engineer II,"Greensboro, NC",5,126,234 ,Employer
+Lynker Corporation,3.9,Software Engineer,"Stennis Space Center, MS",31,78,129 ,Employer
+YouTube,3.2,"Senior Software Engineer, Full Stack, YouTube","New York, NY",1,75,102 ,Glassdoor
+Perforce Software,4.2,Senior Software Engineer - US,Remote,2,115,150 ,Employer
+World Vision USA,3.8,Sr. Software Engineer,United States,16,115,160 ,Employer
+Featurespace,5,Software Engineer,"Atlanta, GA",31,82,92 ,Employer
+Bigbear.ai,3.7,Software Engineer,"Columbia, MD",9,120,130 ,Employer
+"Benistar Administrative Services, Inc.",3.9,AWS Cloud Engineer,"Avon, CT",2,86,131 ,Glassdoor
+State of Colorado Job Opportunities,4.7,Cloud Engineer (Remote from anywhere in Colorado),Colorado,2,92,133 ,Glassdoor
+Intellisource Colorado LLC,3.1,Senior Software Engineer - Enterprise People Technology,"Bentonville, AR",3,112,165 ,Glassdoor
+NBCUniversal,4.4,Post Software Engineer,"Englewood Cliffs, NJ",3,145,162 ,Employer
+Artera Technologies,4.4,Cloud Software Engineers,United States,6,147,189 ,Employer
+Thompson Gray Inc.,4.7,Engineer (Software),Redstone Arsenal,31,72,159 ,Employer
+Origence,4,Software Engineer - CUDL Modernization,Remote,1,79,111 ,Glassdoor
+Medius,3.6,Software Engineer,"Jacksonville, FL",31,115,161 ,Employer
+f5,3.8,Principal Software Engineer,"Seattle, WA",4,82,102 ,Employer
+CNH Industrial,3.8,Software Engineer II,Remote,2,86,136 ,Glassdoor
+Fusion Plus Solutions Inc.,3.7,Software Engineers,"Edison, NJ",31,170,200 ,Employer
+University of Florida,3.2,Software Engineer I/II,Florida,16,90,116 ,Glassdoor
+Northwestern Mutual,3.8,Software Engineer,"Franklin, WI",4,114,152 ,Glassdoor
+Vibrint,3.8,Software Engineer I,"Annapolis Junction, MD",31,80,120 ,Employer
+Hubbell Incorporated,3.4,Sr Assoc Software Engineer,"Avon, CT",1,95,126 ,Glassdoor
+Valkyrie Enterprises,3.8,Junior Computer/Software Engineer (Job ID: 3433),"Huntsville, AL",23,138,178 ,Employer
+Two Six Technologies,4.5,Software Engineer,"Herndon, VA",31,61,147 ,Employer
+Decision Six,3.6,Software Engineer,United States,5,124,211 ,Employer
+Microsoft,4.4,Software Engineer,"Redmond, WA",4,90,117 ,Glassdoor
+Ateliere Creative Technologies,4.1,Senior DevOps Engineer - Los Angeles,"Los Angeles, CA",2,98,209 ,Employer
+OpenAI,3.1,"Software Engineer, Hardware Health","San Francisco, CA",5,78,121 ,Glassdoor
+Two Six Technologies,2.7,Software Engineer,"Tysons Corner, VA",17,100,165 ,Employer
+Splunk,3.5,Software Engineer (US Remote Available),Remote,3,125 ,125 ,Employer
+Sasken,4.1,Software Engineer,United States,6,71,112 ,Glassdoor
+RealmOne,3.8,Software Engineer,United States,5,95,152 ,Employer
+The Wolf Works LLC,4.4,Node JS,"Austin, TX",2,86,105 ,Glassdoor
+Millennium Management,3.8,Software Engineer - C#,"New York, NY",31,135,216 ,Employer
+"Aflac, Incorporated",4,Software Engineer III,Remote,1,93,112 ,Employer
+RingCentral,3.9,Software Engineer,"Belmont, CA",24,104,161 ,Glassdoor
+Dallas Area Rapid Transit,3.7,Software Engineer-BI,"Dallas, TX",31,77,121 ,Glassdoor
+W R Systems,3.5,Software Engineer,"Dahlgren, VA",4,95,134 ,Glassdoor
+"CARECRAFT, INC",3.7,Software Engineer,"Carlsbad, CA",10,125,178 ,Employer
+SpecialT Tech,3.1,Cloud Engineer Manager,Remote,25,76,108 ,Glassdoor
+"Hottinger, Bruel & Kjaer",4.5,Software Engineer,"Pompano Beach, FL",31,77,116 ,Glassdoor
+"CPS Solutions, LLC",4.1,DevOps Engineer,United States,3,82,106 ,Glassdoor
+Northwestern Memorial Healthcare,4.2,Software Developers,"Chicago, IL",10,86,120 ,Glassdoor
+The Swift Group,4.1,Software Engineer,"Columbia, MD",31,96,146 ,Employer
+ASUS Computer International,4.9,Software Engineer - AI,"Hillsboro, OR",31,96,137 ,Glassdoor
+Persistent Systems,4.6,Workday Software Engineer,United States,9,141,239 ,Employer
+Cedar Inc,3.3,Software Engineer II (Communications Platform),"New York, NY",20,108,140 ,Employer
+CVS Health,2.4,"Software Developer - C#, .NET","Scottsdale, AZ",3,108,195 ,Employer
+Nautilus Hyosung America Inc,3.1,Software Engineer,"Irving, TX",3,111,184 ,Employer
+Blue Origin,4.4,Embedded Flight Software Engineer – New Glenn,"Seattle, WA",2,189,284 ,Employer
+West Bend Insurance Company,4.9,Software Engineer,"West Bend, WI",1,79,109 ,Glassdoor
+JBT Corporation,4.1,Software Engineer C#,"Chalfont, PA",15,94,129 ,Glassdoor
+Cedar Inc,3.1,Software Engineer III (Payment Workflows),"New York, NY",19,56,83 ,Glassdoor
+Allied Business Consulting,3.8,SOFTWARE DEVELOPERS,"Somerset, NJ",13,202,290 ,Employer
+"Chick-fil-A, Inc.",2.3,Senior Software Engineer - Backend Development,"Atlanta, GA",11,70,103 ,Glassdoor
+"US AMR-Jones Lang LaSalle Americas, Inc.",3.8,Software Engineering,"San Francisco, CA",2,86,121 ,Glassdoor
+Smart IMS,3.8,Software Engineer,"Austin, TX",31,74,107 ,Glassdoor
+Clearwater Analytics,4.7,Software Development Engineer,"San Jose, CA",31,81,113 ,Glassdoor
+PayPal,3.9,"Software Engineer, Backend","San Jose, CA",2,72,119 ,Glassdoor
+WALGREENS,4.6,Principal Software Engineer,"Bellevue, WA",1,90,125 ,Glassdoor
+The Swift Group,3.7,Software Engineer,"McLean, VA",18,80,150 ,Employer
+Hewlett Packard,3.5,Software Engineer,"Spring, TX",10,72,144 ,Employer
+Microsoft,4,Software Engineer,"Redmond, WA",5,70,95 ,Employer
+New River Systems Corporation,4.4,SharePoint Software Systems Engineer,Remote,17,100,140 ,Employer
+"Modern Technology Solutions, Inc.",4.6,Software Engineer - Associate,"Chantilly, VA",11,124,234 ,Employer
+PQSecure Technologies,3.7,Hardware/Software Engineer,"Boca Raton, FL",31,88,119 ,Glassdoor
+ISPA Technology,4.4,Mid to Senior Level Software Engineer,"San Diego, CA",19,123,198 ,Employer
+OnMed,5,Site Reliability Engineer,"Tampa, FL",23,158,176 ,Employer
+Grote Industries,4.2,Networks - Embedded Software Engineer,"Madison, IN",3,160,180 ,Employer
+WALGREENS,3.9,DevOps Engineer,"Deerfield, IL",1,87,119 ,Glassdoor
+Cloud Software Group,4.5,Software Engineer,"Naperville, IL",12,97,145 ,Employer
+WALGREENS,4.6,"Senior Software Engineer (Full-Stack, Java, JavaScript)","Bellevue, WA",31,89,139 ,Glassdoor
+NationMind Infoservices Pvt Ltd,3.6,Software Engineer,Florida,16,53,103 ,Employer
+Arrowstreet Capital,3.4,Fullstack Software Engineer,"Boston, MA",31,129,228 ,Employer
+Favorited,4.8,Full Stack Engineer,"Santa Monica, CA",2,150,250 ,Employer
+Strategic Thermal Labs,2.5,Software Engineer,"Georgetown, TX",11,116,163 ,Glassdoor
+IdolSoft,3.3,SOFTWARE DEVELOPER,"Irving, TX",31,104,127 ,Glassdoor
+BI Labs,3.1,SOFTWARE DEVELOPERS (834),"Plainsboro, NJ",31,53,96 ,Employer
+Verily,3.5,"Software Engineer, Enterprise Frontend","San Bruno, CA",31,60,90 ,Employer
+Colonial Pipeline Company,4.4,Software Engineer,"Alpharetta, GA",31,143,191 ,Employer
+Leader Communications Inc,4.2,Software Engineer,"Hill AFB, UT",26,142,162 ,Employer
+UCare,3.3,Software Engineer Sr. â€” Net,"Minneapolis, MN",12,89,129 ,Glassdoor
+CliftonLarsonAllen,4.8,DevOps Engineer,"Minneapolis, MN",11,94,156 ,Employer
+Two Six Technologies,3.9,Software Engineer Associate Manager - National General,Remote,4,80,148 ,Glassdoor
+BAE Systems,3.9,Software Engineer,"Herndon, VA",31,62,105 ,Employer
+Nodal Exchange,3.5,Software Engineer (Expert),"Herndon, VA",31,81,164 ,Employer
+Gomez & Companies,3.5,Software Engineer (Mid-level),United States,9,98,145 ,Glassdoor
+"T-Mobile USA, Inc.",3.7,Full Stack Software Engineer & API Developer,"Canoga Park, CA",1,157,207 ,Employer
+M&T Bank,3.5,Sr Software Engineer - Data,"Bellevue, WA",3,133,143 ,Employer
+Pressco Technology,4.5,"API Services - Senior Software Engineer - Java, Spring Boot","Buffalo, NY",10,79,159 ,Employer
+YouTube,3.8,Software Integration & Test Engineer,"Solon, OH",3,132,190 ,Glassdoor
+ISPA Technology,4.2,"Staff Software Engineer, Machine Learning, YouTube Music","New York, NY",1,90,143 ,Glassdoor
+Scentsy Inc,4,Mid-Level Software Systems Engineer,United States,23,101,187 ,Employer
+STRATASCORP,3.5,Software Engineer,"Meridian, ID",5,58,103 ,Glassdoor
+3R Info,3.8,Software Engineer,"Arlington, VA",4,125,200 ,Employer
+Toyota Research Institute,4.1,Software Engineer in Testing,"Canton, MI",31,168 ,168 ,Employer
+Gelber Group,5,Senior Software Engineer,"Los Altos, CA",9,110,143 ,Glassdoor
+Ingrain Systems Inc.,3.9,SOFTWARE ENGINEER,"Jamesburg, NJ",20,95,125 ,Glassdoor
+Carrier,4.7,Software Developers,"Sherman, TX",31,92,158 ,Employer
+NCR,4.2,Software Engineer,"Charlotte, NC",3,147,180 ,Employer
+AnaVation,3.5,Software Engineer IV - Java Fullstack,Indiana,31,75,102 ,Glassdoor
+Soar Technology,3.5,Mid-Level Software Engineer – HYBRID!,"Quantico, VA",31,60,112 ,Employer
+Red Ventures,3.1,Autonomy Software Engineer,"Ann Arbor, MI",2,108,151 ,Glassdoor
+CVS Health,4.1,Software Engineer | The Points Guy,"San Juan, PR",2,123,196 ,Employer
+"Messenger, LLC",4.4,Software Development ITAM Engineer,"Lansing, MI",5,116,166 ,Glassdoor
+Nelnet,3.5,Software Developer,"Auburn, IN",3,59,107 ,Glassdoor
+Slate Magazine,4.8,IT Software Engineer- NBS,"Lincoln, NE",24,104,163 ,Glassdoor
+Adobe,3.5,Software Engineer,"Washington, DC",31,68,80 ,Employer
+Airgas,4.1,Software Engineer,"Lehi, UT",12,83,107 ,Glassdoor
+Umbra,3.9,Firmware Engineer,"Cheshire, CT",2,109,209 ,Employer
+Uber,3.8,Senior Software Engineer,"Santa Barbara, CA",5,97,197 ,Employer
+Collaborative Robotics,3.7,Software Engineer II - Uber Eats,"San Francisco, CA",27,57,96 ,Glassdoor
+Werfen,3.3,"Software Engineer, Robotics","Santa Clara, CA",8,98,145 ,Glassdoor
+Snapchat,4.3,"Software Development Engineer in Test, Digital Solutions","Bedford, MA",19,66,90 ,Glassdoor
+Raytheon,4,Software Engineer,"Cambridge, MA",2,79,168 ,Employer
+Snapchat,3.8,Junior Software Engineer,"Annapolis Junction, MD",6,102,174 ,Employer
+Hudson River Trading,3.9,"Software Engineer, C++, 3+ Years of Experience","Los Angeles, CA",4,73,108 ,Glassdoor
+Whisker,4.3,Systems Software Engineer,"New York, NY",31,110,190 ,Employer
+Mastercard,3.1,Senior Software Engineer,"Auburn Hills, MI",31,94,137 ,Glassdoor
+Savannah River Mission Completion,3.6,SoftWare Engineer II,"O Fallon, MO",8,89,113 ,Glassdoor
+Mill-Max,3.8,Associate Software Developer,"Aiken, SC",9,80,100 ,Employer
+Disney Entertainment & ESPN Technology,3.8,SOFTWARE ENGINEER TRAINEE,"Oyster Bay, NY",24,128,179 ,Glassdoor
+Coca-Cola,4.2,Sr Software Engineer,"Seattle, WA",1,74,125 ,Glassdoor
+Kaleido,4.1,Staff Software Engineer,"Atlanta, GA",4,90,187 ,Employer
+M&T Bank,3.7,Full Stack Engineer,"Raleigh, NC",5,143,256 ,Employer
+Lufburrow & Co,3.4,"Software Engineer - API, Java, Spring Boot","Buffalo, NY",31,114,145 ,Glassdoor
+Boost Tech,4.1,Software Engineer - Hybrid,"Havre de Grace, MD",31,101,155 ,Glassdoor
+BAE Systems,3.9,Senior Software Engineer (CRM),Remote,2,84,128 ,Glassdoor
+Veracity Engineering,4.6,Software Engineer (multiple openings),"Fort Collins, CO",18,99,137 ,Glassdoor
+M&T Bank,4.1,"Software Engineer II, C++ Backend","Palo Alto, CA",5,141,211 ,Employer
+CVS Health,4.2,Software Engineer II,"Wilmington, DE",31,76,128 ,Employer
+Microsoft,4.1,Junior Software Developer (Java & Azure Cloud),"Woonsocket, RI",2,93,129 ,Glassdoor
+Honda Research Institute USA,4.2,Senior Software Engineer,"Boston, MA",31,86,145 ,Glassdoor
+Activision,4,Software Engineer for Mobile Robots,"San Jose, CA",13,67,112 ,Glassdoor
+thatgamecompany,3.6,Senior Software Engineer,"Santa Monica, CA",9,116,150 ,Employer
+BNY Mellon,4,Build Engineer,California,4,85,115 ,Employer
+Recruiting From Scratch,3.6,"Vice President, Back-End Engineer I","Lake Mary, FL",2,90,115 ,Glassdoor
+"Akina, Inc.",3.9,Founding Software Engineer,"San Francisco, CA",3,92,156 ,Employer
+Vonnen,4.8,Software Engineer - 1 (Kubernetes/Python),"Annapolis Junction, MD",18,150,200 ,Employer
+Capgemini,4.5,Software Engineer,"Santa Clara, CA",9,95,147 ,Glassdoor
+"Stefanini, Inc",3.6,Software Engineer - Redis,"Irving, TX",2,102,148 ,Glassdoor
+"Link, LLC",4.9,Release Engineer,"Chicago, IL",9,86,109 ,Glassdoor
+Autodesk,3.9,"Golang Software Engineer (VISTA BIGHITTER), BS+7, Telework","Annapolis Junction, MD",11,87,125 ,Glassdoor
+JPMorgan Chase & Co,4.8,Software Engineer (ID),United States,4,142,183 ,Employer
+WR Systems,4.2,Software Engineer,"Jersey City, NJ",2,77,125 ,Glassdoor
+Acuity Brands,3.5,Software Engineer,"Dahlgren, VA",3,162,244 ,Employer
+Cisco Systems,4.1,Software Engineer,"Conyers, GA",3,85,104 ,Glassdoor
+WALGREENS,3.3,Software QA Engineer,"San Jose, CA",12,140,145 ,Employer
+"Vivint, Inc.",3.8,Senior Software Engineer,"Deerfield, IL",2,95,130 ,Glassdoor
+Caelum Research Corporation,4.1,Sr. Software Engineer,"Lehi, UT",4,90,150 ,Employer
+Oracle,4.5,Software Engineer,"Carlisle, PA",22,140,150 ,Employer
+Fidelity Investments,3.8,Software Developer,"Redwood City, CA",1,183,297 ,Employer
+Colorado State University,4.5,Cloud Engineer,"Westlake, TX",9,120,140 ,Employer
+Bayer,2.3,Application Programmer Analyst/Developer I,"Fort Collins, CO",5,97,129 ,Glassdoor
+USAA,3.9,Software Engineer II,"Indianola, PA",12,50,90 ,Employer
+Accenture Federal Services,3.1,Senior React/Javascript Software Engineer,"San Antonio, TX",1,74,122 ,Employer
+Gundersen Health System,5,Software Engineer,"Lorton, VA",13,85,150 ,Employer
+"JRC Integrated Systems, LLC",3.9,Software Engineer | Front End Developer,"Onalaska, WI",31,82,114 ,Glassdoor
+XL Softek,3.9,Software Engineer,"Washington, DC",11,107,150 ,Employer
+kasmo cloud solutions,4,Software Engineers,"Suwanee, GA",31,215,220 ,Employer
+"ICR, Inc.",4.2,Software Engineer,"Carol Stream, IL",5,90,180 ,Employer
+Workday,4,"Software Engineer - Front End (Dashboard) - Aurora, CO","Aurora, CO",31,130,160 ,Employer
+360care,3,"Sr Associate Software Engineer, Database as a Service","Atlanta, GA",5,75,126 ,Glassdoor
+Amex,3.5,Software Engineer,"Louisville, KY",31,79,119 ,Glassdoor
+DKW Communications,3.5,Senior Engineer - Java - GO2 Unify,"Sunrise, FL",31,125,150 ,Employer
+"SICK, Inc.",4.1,Senior Software Engineer,"Point Mugu NAWC, CA",4,77,102 ,Glassdoor
+Antithesis,3.2,Software Engineer II,"Minneapolis, MN",3,102,138 ,Glassdoor
+Rekuten Global,3.9,Junior Ruby on Rails Engineer,Remote,3,115,155 ,Glassdoor
+Tencent,4,Senior Software Engineer,"Vienna, VA",2,84,132 ,Glassdoor
+Zoox,4.1,Security Software Engineer I,"Palo Alto, CA",6,80,108 ,Glassdoor
+CyberCore Technologies,4.3,Software Engineer 1,Maryland,31,148,230 ,Employer
+Synergy ECP,4.1,"Software Engineer, Workflow Orchestration","Foster City, CA",31,81,101 ,Glassdoor
+Innovative Defense Technologies (IDT),3.9,Software Engineer 3,"Annapolis Junction, MD",19,65,112 ,Glassdoor
+VETERANS ENGINEERING INCORPORATED,4.1,Backend Python Software Engineer,"Annapolis Junction, MD",31,88,117 ,Glassdoor
+Solvere Technical Group,3.6,Software Engineer,"Fall River, MA",31,10,20 ,Employer
+"IRALOGIX,Inc",3.9,Cloud Engineer,United States,10,111,153 ,Glassdoor
+Nava,3.8,Software Engineer,"Indian Head, MD",2,91,126 ,Glassdoor
+f5,3.6,Senior Software Engineer,"Pittsburgh, PA",4,125,140 ,Employer
+BAE Systems,4.5,Sr. Software Engineer,Remote,2,66,116 ,Glassdoor
+Synergy ECP,3.4,Software Engineer III,"San Jose, CA",19,108,146 ,Glassdoor
+GE HEALTHCARE,4,"Engineer, Junior Software","Lexington Park, MD",31,90,130 ,Employer
+TC Energy,2.4,Software Engineer,"Annapolis Junction, MD",31,80,90 ,Employer
+Principal Financial Group,4.3,"Senior Software Engineer (Hybrid, Onsite)","Milwaukee, WI",3,86,119 ,Glassdoor
+Schlumberger,3.4,New Engineer-in-Training (NET) Rotational Program,"Houston, TX",6,120,250 ,Employer
+JBT Corporation,4.6,Back End Software Engineer,"Houston, TX",9,55,90 ,Employer
+FLASH Technology Group,4.2,Software Engineer,"San Mateo, CA",31,84,157 ,Employer
+Innovative Defense Technologies (IDT),3.7,DevOps Engineer,"Chalfont, PA",31,96,128 ,Glassdoor
+Fairfax County Public Schools,4.2,Software Engineer I,"Laurel, MD",31,106,125 ,Employer
+Scholarly,4.5,Software Engineer,United States,5,81,123 ,Glassdoor
+Innovative Defense Technologies (IDT),3,Software Engineer (One Year Only),"Wilton Woods, VA",31,92,131 ,Glassdoor
+Burst Inc.,2,Software Engineer,"Seattle, WA",9,115,166 ,Glassdoor
+USN Technical Associates,3.9,DevSecOps Software Engineer,"Fall River, MA",5,113,161 ,Glassdoor
+SNC,2.8,Video Software Engineer,"Lexington, MA",11,160,385 ,Employer
+Decision Six,4.1,Contract Software Engineer,"Los Angeles, CA",5,62,102 ,Glassdoor
+Laiba Technologies,4.4,Software Engineer II,"Southern Pines, NC",1,73,110 ,Glassdoor
+Teamups,4.4,DevOps Engineer,"Newtown Square, PA",5,200,370 ,Employer
+Delta Dental Ins.,4,DO178C Software Engineer,"Everett, WA",31,93,147 ,Glassdoor
+Valkyrie Enterprises,4.1,Senior Software Engineer,"Seattle, WA",31,69,107 ,Glassdoor
+UiPath,3.7,Expert Software Engineer,"Alpharetta, GA",1,50,60 ,Employer
+Atlas Copco Tools & Assembly Systems LLC,3.7,Software Engineer (Job ID:3425),"Huntsville, AL",27,70,108 ,Glassdoor
+ANB Sourcing LLC,3.8,Senior Software Engineer,"Bellevue, WA",9,102,134 ,Glassdoor
+McIntire Solutions,4.5,Software Engineer,"Auburn Hills, MI",13,103,133 ,Glassdoor
+Literati,3.7,Software Systems Engineer/DevOps Engineer,"Chantilly, VA",18,84,110 ,Glassdoor
+"Rochester Software Associates, Inc.",4.1,Clojure Software Engineer,"Agoura Hills, CA",4,66,94 ,Glassdoor
+Plaid,3.7,WordPress Full Stack Engineer (React),Texas,1,102,149 ,Glassdoor
+TigerGraph,3.9,C# Software Developer,United States,10,187,197 ,Employer
+"Garmin International, Inc.",3.7,Experienced Software Engineer - Scaled Access,"New York, NY",31,70,96 ,Glassdoor
+Resilio Inc.,4.4,Software Engineer,"Redwood City, CA",5,100,110 ,Employer
+Candid,3.7,Software Certification Engineer 1 - Software Quality,"Salem, OR",25,83,116 ,Glassdoor
+Amex,4.3,Technical Support Engineer (Endpoint Software),Virginia,9,100,250 ,Employer
+Radiance Technologies,4.4,Ecosystems Software Engineer,United States,17,100,115 ,Employer
+Fabletics,3.6,Engineer,"Phoenix, AZ",2,64,101 ,Glassdoor
+Delta Dental Ins.,3.7,R&D Software Engineer,"Stennis Space Center, MS",31,66,68 ,Employer
+Fractal Analytics,4.1,Sr. Software Engineer,California,24,79,117 ,Glassdoor
+Microchip Technology,2.4,Expert Software Engineer,"Oakland, CA",1,140 ,140 ,Employer
+York Space Systems,4.2,Software Development Engineer,California,31,118,169 ,Glassdoor
+Software Productivity Strategists,3.3,Sr. Full Stack Software Engineer,"Greenwood Village, CO",3,130,270 ,Employer
+NeuroPace,4.2,Software Engineer,"Lincoln, NE",31,110,157 ,Employer
+OceanFrogs,2.5,Software Engineer,"Rockville, MD",31,93,130 ,Glassdoor
+"iconectiv, LLC.",3.5,Full Stack Software Engineer,"Mountain View, CA",7,120,140 ,Employer
+The Aerospace Corporation,3.9,Full Stack Software Developer,"Duluth, GA",31,94,160 ,Employer
+Fetch Package,4.8,Software Engineer (Oracle Database Expertise),"Bridgewater, NJ",4,101,144 ,Glassdoor
+Zenith Services,4.7,Data Engineer / Software Engineer,"Chantilly, VA",31,108,156 ,Glassdoor
+Matthews International Corporation,3.9,Lead Front-End Software Engineer,"Austin, TX",4,74,100 ,Glassdoor
+Oracle,2.9,React Native Engineer,"Bentonville, AR",31,73,100 ,Glassdoor
+NVIDIA,4,Software Engineer,"Apopka, FL",3,112,196 ,Employer
+PingWind,4,Software Developer,United States,1,98,137 ,Glassdoor
+Versaterm,3.5,Senior Full-Stack Web Applications Software Engineer,"Santa Clara, CA",1,80,94 ,Employer
+Apollo Technology Solutions LLC,4.3,Software Developer*,"Scott Air Force Base, IL",9,89,130 ,Glassdoor
+Navrit Creation,3.6,Software Engineer,"Lexington, SC",16,78,131 ,Glassdoor
+Amazon.com Services LLC,5,Sr. Front End Engineer (React),"Charlotte, NC",2,65,107 ,Glassdoor
+Schneider Electric,3.6,Freelance Web Developer,"Colony, AL",1,130,300 ,Employer
+Akira Technologies Inc.,3.7,"Software Dev Engineer, Modeling Software","Boston, MA",10,66,98 ,Employer
+CTC Group,4.2,Systems Application Engineer II - Software,"Secaucus, NJ",1,153,225 ,Employer
+Space Coast Intelligent Solutions,3.9,ServiceNow Software Engineer,"Washington, DC",9,69,103 ,Employer
+Credo,3.9,Python Developer,"Fort Meade, MD",6,83,114 ,Glassdoor
+9th networks Inc,4.4,Software Engineer IV,"Melbourne, FL",31,107,174 ,Employer
+Tuvoli,3.1,System Software Engineer,"San Jose, CA",3,78 ,78 ,Employer
+Walter P Moore,4.1,Go Lang/Platform Engineer,"Jersey City, NJ",3,175,265 ,Employer
+LinQuest Corporation,3.9,Senior Software Engineer,Massachusetts,16,53,107 ,Employer
+Hewlett Packard,5,Software Engineer,"Beavercreek, OH",31,86,128 ,Glassdoor
+Dupli Envelope & Graphics,4.8,"Software Engineer, Innovation Lab","San Francisco, CA",18,165,215 ,Employer
+Coinbase,4.2,Software Quality Engineer,"Fort Collins, CO",10,165,215 ,Employer
+LSEG (London Stock Exchange Group),4,Software Support Engineer,"Syracuse, NY",3,102,138 ,Glassdoor
+Inabia Software & Consulting Inc.,3.8,Software Engineer,Remote,12,76,175 ,Employer
+PMall,4.5,Full Stack Engineer,"Washington, DC",31,96,118 ,Employer
+Alloy,4,Software Developer,"Bellevue, WA",31,86,129 ,Employer
+QinetiQ US,3.9,Front-End Developer,"Burr Ridge, IL",10,160,385 ,Employer
+Caterpillar,4,Solutions Engineer,United States,3,184,337 ,Employer
+"Jason Pharmaceuticals, Inc.",4,Software Engineer,"McLean, VA",9,127,184 ,Employer
+IntelliBridge LLC,3.6,Software Engineer,"Peoria, IL",2,79,130 ,Glassdoor
+Snyk,3.4,Sr Software Engineer,"Lehi, UT",10,120,207 ,Employer
+OpenAI,4.2,Software Engineer,"Washington, DC",10,112,152 ,Employer
+Vertex Professional Service LLC,2.7,Senior Software Engineer (Typescript/Go),"Boston, MA",2,130,158 ,Glassdoor
+"deciBel Research, Inc.",2.7,"Software Engineer, Backend","San Francisco, CA",5,103,172 ,Employer
+OpenAI,4.4,"Software Engineer II (inSITE) - ""W-TRS""","Orlando, FL",2,82,209 ,Employer
+COMSOL Inc.,3.1,Mid-Level Software Engineer,"Huntsville, AL",25,116,174 ,Employer
+Infosys,3.8,"Full Stack Engineer, Leverage Engineering","San Francisco, CA",6,130,165 ,Employer
+Hero Facility Services,3.8,Software Developer – Ray Optics,"Burlington, MA",4,150,185 ,Employer
+QED Systems LLC,3.9,Junior Python Developer,"Charlotte, NC",2,98,209 ,Employer
+Kasasa,4.4,Entry Level Developer,"Melbourne, FL",3,102,204 ,Employer
+"Delta Air Lines, Inc.",3.7,SOFTWARE ENGINEER,"Aberdeen Proving Ground, MD",31,125,140 ,Employer
+HAN IT,3.6,Senior Software Engineer (Hybrid),"Austin, TX",11,108,216 ,Employer
+Innovative Solutions and Support,3.9,Software Development Engineer,"Atlanta, GA",3,79,116 ,Glassdoor
+Promega,4.8,Python Developer,"Morris Plains, NJ",3,67,128 ,Employer
+Revenue Management Solutions Llc,3.7,Software Verification Engineer,"Exton, PA",12,129,162 ,Employer
+Cityblock Health,3.8,"Software Engineer, Instrumentation","Madison, WI",16,90,110 ,Employer
+Astrion,3.7,DevOps Engineer,"Oklahoma City, OK",12,117,306 ,Employer
+Diverse Career Solutions,3.4,Staff Software Engineer,New York State,9,100,115 ,Employer
+Synergy ECP,4.2,Software Developer,"Eglin AFB, FL",17,87,142 ,Glassdoor
+"ICR, Inc.",4,Sr. Software Engineer,Remote,3,92,132 ,Glassdoor
+Broadridge,3.8,Software Engineer,"Columbia, MD",31,105,160 ,Employer
+Zurn Elkay Water Solutions,5,"Software Systems Engineer - Mason, OH","Mason, OH",31,144,196 ,Glassdoor
+Florida State College at Jacksonville,4.2,Deployment Engineer (Hybrid),"Newark, NJ",9,69,91 ,Glassdoor
+Q9Software,3.1,IoT Engineer,"Milwaukee, WI",27,80,110 ,Employer
+JPMorgan Chase & Co,3.8,Engineer IV Software,"Jacksonville, FL",27,100,153 ,Glassdoor
+The Bank of New York Mellon Corporation,3.4,Entry Level to Senior Level Software Developers,"Germantown, MD",31,170,200 ,Employer
+Cisco Systems,4.5,Software Engineer,"Jersey City, NJ",4,87,124 ,Glassdoor
+Grand Canyon Education,4,2025 BNY Summer Internship Program - Engineering (Developer),"Pittsburgh, PA",6,185,206 ,Employer
+Captivation Software,3.3,Software Engineer,"San Jose, CA",31,80,133 ,Employer
+DocuSign,4.6,Jr. Developer,"Phoenix, AZ",3,90,127 ,Glassdoor
+"Canon Medical Research USA, Inc.",3.6,Software Engineer 0 - Java/React/Docker/AWS,"Annapolis Junction, MD",30,108,199 ,Employer
+Standard Bots,2.5,AI SaaS Engineer,"San Francisco, CA",1,62,102 ,Glassdoor
+American AgCredit,4.1,Software Engineer,"Boston, MA",1,85,104 ,Glassdoor
+KAPSCH,4,Software Quality Engineer,"Glen Cove, NY",11,73,127 ,Employer
+Prevail,3.9,DevOps Engineer,Remote,2,100,140 ,Glassdoor
+DCS Corp,4.8,Software Engineer,"Chantilly, VA",31,160,194 ,Employer
+Consensus Health,3.9,Software Engineer Video,"San Francisco, CA",5,107,145 ,Glassdoor
+Rippling,4.2,Software Engineer,"Dayton, OH",3,74,131 ,Glassdoor
+ACI Worldwide,4,Associate Software Engineer,"Lenexa, KS",5,240 ,240 ,Employer
+Fusion Innovation,5,Software Engineer - Hybrid,"Norcross, GA",3,70,120 ,Employer
+"Clarity Innovations, LLC",4.1,Software Test Engineer,"Dearborn, MI",1,160,225 ,Employer
+RippleMatch Opportunities,3.9,Software Engineer,"Herndon, VA",31,99,134 ,Glassdoor
+Power3 Solutions and Partnering Companies,3.5,Jr. Java Software Engineer (SWE1) (PP) 228,"Annapolis Junction, MD",31,102,143 ,Glassdoor
+Datadog,3.9,"IMC - Software Engineer, application via RippleMatch","Chicago, IL",4,150,240 ,Employer
+PACCAR,4.2,Python Engineer,"Annapolis Junction, MD",10,160,170 ,Employer
+Front,4.1,Senior Software Engineer - Frontend - Sheets,United States,11,144,200 ,Employer
+Northrop Grumman,4.1,Vehicle Software and Diagnostics Tool Test Engineer,"Mount Vernon, WA",4,110,120 ,Employer
+Pegasystems,4.1,"Backend Software Engineer, Deliverability","San Francisco, CA",4,165,211 ,Employer
+Lawrence Berkeley National Laboratory,3.6,2024 Associate Software Engineer - Linthicum MD,"Linthicum, MD",1,92,116 ,Glassdoor
+Zoox,3.9,Optimization Software Engineer,"San Francisco, CA",31,66,132 ,Employer
+GLOBALFOUNDRIES,3.7,"Associate Software Engineer - Technology Development Program, Summer 2025 - Atlanta, GA","Atlanta, GA",1,140,175 ,Employer
+TRU47,4.8,Software Engineer - Perception ML Ops,"Boston, MA",31,169,225 ,Employer
+Schneider Electric,4.1,"Design Enablement Engineer, Software Engineering AI/Machine Learning (2024 New College Graduate)","Malta, NY",23,61,95 ,Employer
+Gopuff,3.2,Shopify Webmaster,Remote,3,90,125 ,Employer
+Gopuff,3.6,Software Development Test Engineer - Electrical IoT Devices,"Foxborough, MA",1,162,284 ,Employer
+Camelot Integrated Solutions Inc.,3.9,Senior Software Engineer - Delivery Tech,"Miami, FL",17,91,137 ,Employer
+CVS Health,5,Senior Software Engineer - Warehouse,"Miami, FL",17,160,175 ,Employer
+BOEING,4.6,Senior Software Engineer I,"Houston, TX",31,177,323 ,Employer
+Publix,3.4,Software Engineer - Enterprise Identity Services,"Hartford, CT",11,133,193 ,Employer
+Experian,4.9,Software Engineer - Junior Level,"Annapolis Junction, MD",11,81,99 ,Glassdoor
+OpenAI,4.3,Software Engineer – Customer Payments Support,"Lakeland, FL",20,85,95 ,Employer
+ByteDance,3.6,Staff Software Engineer (Remote),Texas,3,180,339 ,Employer
+Alterra Mountain Company,4.2,"Software Engineer, Full Stack","San Francisco, CA",6,163,200 ,Employer
+Experian,3.8,Senior Frontend Software Engineer - Customer Service Plateform - Seattle,"Seattle, WA",31,85,150 ,Employer
+"Clarity Innovations, LLC",3.4,"Software Engineer, Mobile (React Native)","Denver, CO",13,80,110 ,Employer
+Amazon Advertising LLC,3.4,Senior Software Engineer (Remote),California,3,93,128 ,Glassdoor
+BOEING,4.1,Junior Software Engineer (SWE1) (QC) TTO16-022,"Annapolis Junction, MD",31,112,154 ,Employer
+Bose,4.1,"Software Quality Assurance Engineer (Level 6), Automotive",United States,11,155,221 ,Employer
+Macy’s,4.1,Front End/UI Mid-Level Software Engineer,"Annapolis Junction, MD",16,102,132 ,Employer
+Microsoft,5,DSP Software Engineer,"Framingham, MA",31,80,111 ,Glassdoor
+DraftKings,4.1,Lead Software Engineer - Supply Chain,"Johns Creek, GA",2,187,280 ,Employer
+GE Appliances,4,Software Engineer,"Redmond, WA",31,105,155 ,Glassdoor
+Quantum Systems Inc,4.1,"Senior Software Engineer, IOS",Remote,18,92,120 ,Glassdoor
+"Kaseware, Inc.",4.1,Software Engineering Co-op_Summer 2025,"Louisville, KY",31,230,280 ,Employer
+Microsoft,4.1,Software Engineer,"Moorpark, CA",19,94,128 ,Glassdoor
+CVS Health,4.2,Software Engineer,"Denver, CO",27,129 ,129 ,Employer
+JBT Corporation,4.6,Software Engineer II - Automated Reasoning and Testing,"Redmond, WA",5,80,180 ,Employer
+Fanatics Inc.,3.9,Sr Software Development Engineer,"Buffalo Grove, IL",3,93,129 ,Glassdoor
+Innovative Defense Technologies (IDT),4.1,Senior Software Engineer C++,"Chalfont, PA",31,105,190 ,Employer
+Microchip Technology,4,"Software Engineer II, (Java/AWS)",United States,12,139,169 ,Employer
+"Crunchyroll, LLC",4.2,Frontend Software Engineer,"Mount Laurel, NJ",5,54,98 ,Employer
+Accrete.AI,3.7,Engineer I-Software,"San Jose, CA",23,55,186 ,Employer
+Roku,3.8,"Software Engineer III, Android","Culver City, CA",31,101,139 ,Glassdoor
+Early Warning Services,3.6,Machine Learning Engineer (Early Career),"New York, NY",19,88,120 ,Glassdoor
+Workday,5,"Senior Software Engineer, Service Mesh","Boston, MA",5,129,202 ,Employer
+Grainger,4.1,"Software Engineer - Java, Zelle","Scottsdale, AZ",1,70,115 ,Employer
+Costco Wholesale,4.7,Front-End Engineer - Content Platform,"Boulder, CO",31,91,134 ,Glassdoor
+Mochi Health,3.5,Software Engineer IV (Success Factors - Employee Central Payroll),"Lake Forest, IL",1,92,124 ,Glassdoor
+Jacobs,4.2,Software Engineer - Digital Data Products,"Seattle, WA",10,115,190 ,Employer
+Boeing Intelligence & Analytics,4.2,"Senior Software Engineer, Frontend","San Francisco, CA",7,94,139 ,Glassdoor
+NetApp,4,Software Test Engineer,"Kennedy Space Center, FL",31,140,216 ,Glassdoor
+Alphataraxia,3.9,Entry Level Software Engineer,"Annapolis Junction, MD",4,90,103 ,Employer
+DaqScribe Solutions,4.7,Software Engineer - C/C++,"San Jose, CA",10,95,170 ,Employer
+BOEING,4,Senior Software Engineer,"Washington, DC",31,343,637 ,Employer
+Honeywell,4.8,Software Engineer,United States,10,172,223 ,Employer
+State Street,3.4,"Software Engineer II - .Net, C#, Azure","Phoenix, AZ",13,93,186 ,Employer
+"Garmin International, Inc.",3.9,Senior Software Engineer - Courier Pricing,"New York, NY",1,83,110 ,Glassdoor
+Adobe,4.5,"Software Quality Assurance Engineer, Assistance Vice President","Quincy, MA",31,120 ,120 ,Employer
+Honeywell,5,Embedded Software Engineer,"Salem, OR",11,88,140 ,Employer
+Honeywell,4.3,Software Development Engineer,"Lehi, UT",20,95,136 ,Glassdoor
+Johns Hopkins University,4.8,Software Engineering/Electrical Engineering Co-op - Fall 2024 (US Persons),"Mason, OH",27,100,130 ,Employer
+University of Vermont,4.1,Software Engineer II,"Mason, OH",5,159,175 ,Employer
+Federal Reserve Bank of Dallas,3.5,Software Engineer,"Baltimore, MD",31,104,348 ,Employer
+"Grammarly, Inc.",4,Research Software Engineer,"Burlington, VT",4,98,209 ,Employer
+SCD Information Technology,3.9,Software Engineer,"Dallas, TX",23,78,104 ,Employer
+Clarity Innovations,4,"Software Engineer, Data Engineering",United States,4,100 ,100 ,Employer
+"Akina, Inc.",4,Sr. Software Engineer,"Columbia, MD",1,64,128 ,Employer
+Volvo Group,3.9,Software Engineer - Level 1 (RR) RRTN-8319,"Annapolis Junction, MD",31,117,216 ,Employer
+Calspan Corporation,3.7,Software Engineer - 3 (JavaScript/Go/Python),"Annapolis Junction, MD",3,135,247 ,Employer
+Zoox,4.2,Co-Op: Software (Spring 2025),"Shippensburg, PA",11,83,136 ,Glassdoor
+"Garmin International, Inc.",3.8,"Associate Software Engineer, Edwards Air Force Base","Edwards AFB, CA",26,85,130 ,Glassdoor
+"HireIO, Inc.",3.6,Senior Software Engineer - Aviation Databases,"Olathe, KS",30,73,88 ,Employer
+PAC GROUP LLC,3.5,Full Stack Java Software Engineer (hybrid),"Annapolis Junction, MD",12,59,88 ,Employer
+Fanatics Inc.,3,Software Engineer,"San Jose, CA",12,105,146 ,Glassdoor
+Emergent Software,4.1,Software and Systems Engineer,"Suffolk, VA",31,70,125 ,Employer
+Harvard University,4.1,Sr Software Engineer (Back-end),"New York, NY",18,62,98 ,Glassdoor
+Zoox,4.9,Software Engineer (Python),United States,4,82,119 ,Glassdoor
+Intone Networks,3.8,"Sr. Software Engineer, HBS Online","Boston, MA",31,80,113 ,Glassdoor
+CARTIKTECH LLC,4.1,Software Development Engineer in Test,"Foster City, CA",6,67,106 ,Glassdoor
+Abbott Laboratories,3.9,Software Engineer,"Austin, TX",19,144,200 ,Employer
+Prove,3.4,Senior Software Engineer,"Chicago, IL",4,129,224 ,Employer
+Fanatics Inc.,3.5,Software Engineer II,"Sylmar, CA",31,169 ,169 ,Employer
+Themis Insight,3.9,Software Engineer III,"New York, NY",31,130,270 ,Employer
+World Vision USA,4.9,Associate Software Engineer - C# Emphasis,"Pullman, WA",31,140,180 ,Employer
+Rippling,3.7,Jr. Software Engineer - Hybrid/Remote,Remote,2,69,98 ,Glassdoor
+Hop Labs,4.2,Software Development Engineer III,United States,16,59,86 ,Glassdoor
+"Hawaiian Airlines, Inc.",3.2,Staff Software Engineer - Documents,United States,2,80,123 ,Glassdoor
+NetApp,3.9,ML Software Engineer,Remote,31,105,152 ,Glassdoor
+Quantum Systems Inc,4.1,"Software Developer Engineer, IT Technical Operations","Honolulu, HI",10,135,175 ,Employer
+Salesforce,3.9,Software Engineer,Remote,10,154,279 ,Employer
+Visa,3.7,Software Engineer Lead,"Moorpark, CA",12,86,145 ,Glassdoor
+Honeywell,3.6,Full-Stack Software Engineer – LMTS / PMTS,"San Francisco, CA",31,104,348 ,Employer
+Oliver Wyman Group,3.4,Software Engineer – Senior Consultant Level - Tink,"Austin, TX",4,76,155 ,Employer
+NVIDIA,2.5,Software Engineer I,"Richardson, TX",31,83,114 ,Glassdoor
+Morgan Stanley,4.4,NERA Associate Software Engineer,"White Plains, NY",31,155,221 ,Employer
+Amex,4.5,System Software Engineer – Autonomous Vehicles Platform,"Santa Clara, CA",31,100,200 ,Employer
+Multi State Lottery Association,4,"Associate, Python / Perl Dev","Alpharetta, GA",10,83,110 ,Glassdoor
+EOG Resources,3.4,"Backend Software Engineer, Digital Banking-Payments","Phoenix, AZ",6,99 ,99 ,Employer
+BAXTER,3.7,Senior Software Engineer,"Johnston, IA",11,129,207 ,Employer
+Afterpay,3.7,Software Engineer I,"Houston, TX",31,161,215 ,Glassdoor
+U.S. Bank National Association,4,Senior Backend Software Engineer (Hybrid),"Bellevue, WA",31,93,132 ,Glassdoor
+Geon Technologies,3.8,"Software Engineer - PubSub, Cash App","San Francisco, CA",1,95,115 ,Employer
+INTEL,5,"Software Engineer 2 - Mainframe (Cobol, JCL, VSAM)","Brookfield, WI",12,310,465 ,Employer
+TDI Technologies,4.1,Software Engineer,"Annapolis Junction, MD",31,117,160 ,Glassdoor
+DAIKIN COMFORT TECHNOLOGIES MFG LP,4.3,Software Engineer / Simulation - Virtual Prototyping,"San Jose, CA",21,213,293 ,Employer
+Intone Networks,4.4,C# Software Engineer,Pennsylvania,6,87,124 ,Glassdoor
+Intone Networks,3.6,SOFTWARE ENGINEER 3,"Chatsworth, CA",4,163,294 ,Employer
+Wise,3.6,Software Engineer in Test,"Westlake, TX",25,195,230 ,Employer
+"Garmin International, Inc.",3.1,Jr Cloud Engineer,"Phoenix, AZ",9,70,90 ,Employer
+Nyla Technology Solutions,4.2,"Senior Software Engineer II, Wise Account","Austin, TX",19,86,109 ,Employer
+Wellington Management,3,Senior .NET Software Engineer,"Cary, NC",4,79,124 ,Glassdoor
+Synergy ECP,3.5,Software Engineer,"Annapolis Junction, MD",31,122,147 ,Employer
+Costco Wholesale,3.1,Senior Software Engineer,"Boston, MA",31,110,154 ,Employer
+"Vizient, Inc.",4.5,Software Engineer,"Annapolis Junction, MD",31,119,142 ,Employer
+Leidos,3.7,Software Engineer - IT Sustainability,"Seattle, WA",17,120,150 ,Employer
+Noblis,3.7,Senior Software Engineer,"Irving, TX",31,85,131 ,Glassdoor
+ELEVI Associates,4.7,Junior Software Engineer - Panama Shift!,"Annapolis Junction, MD",31,60,80 ,Employer
+ASCENDING,4,Software Solutions Engineer – Multiple Levels,"Oklahoma City, OK",31,112,177 ,Employer
+Trellint,4,Sr Software Engineer,"Annapolis Junction, MD",4,90,104 ,Employer
+Synergy ECP,4.1,Cloud Software Engineer,"Fairfax, VA",31,79,159 ,Employer
+Lockheed Martin,3.6,R&D Software Engineer II,Maryland,11,195,245 ,Employer
+"Trusted Space, Inc.",4.4,Software Engineer 1,"Columbia, MD",31,66,112 ,Glassdoor
+State Street,4.2,Software Engineer,"Highlands Ranch, CO",2,145,190 ,Employer
+"Availity, LLC.",4,Software Engineer,Colorado,16,86,127 ,Glassdoor
+BorgWarner,1,"Software Development Engineer, Officer, Onsite","Quincy, MA",3,120,140 ,Employer
+Ford Motor Company,4.1,Node.js/Kotlin Software Engineer IV,"Jacksonville, FL",24,61,89 ,Glassdoor
+Forterra,3.9,Software Resident Engineer,"Auburn Hills, MI",6,68,102 ,Glassdoor
+Epsilon,3.1,Software Engineer,"Dearborn, MI",5,79,125 ,Glassdoor
+ByteDance,3.3,Perception Software Engineer - ML Ops,Remote,31,100,155 ,Glassdoor
+Logistics Management Institute,3.7,Senior Front End Software Engineer,"Chicago, IL",10,94,122 ,Glassdoor
+Sirius XM,3.6,Cloud Engineer,Remote,3,105,125 ,Employer
+Warner Bros. Discovery,3.8,Custom Software Engineer,"Pompano Beach, FL",31,103,147 ,Glassdoor
+Peloton,3.3,"Senior Software Engineer - Python, Celery, Redis","Oakland, CA",3,81,118 ,Glassdoor
+Movius Interactive Corporation,3.4,"VP, Software Engineering",United States,6,122,172 ,Glassdoor
+Accenture Federal Services,4,Site Reliability Engineer,United States,6,108,216 ,Employer
+Corteva,3.9,Software Engineer- Backend,"Fremont, CA",19,122,184 ,Employer
+IntraFi Network,3.3,Software Engineer,"Elkridge, MD",3,121,181 ,Employer
+PSEG,3.9,Software Engineer II,"Johnston, IA",9,78,133 ,Employer
+Ryzlink DBA Chuwa America,3.1,Senior Software Engineer,"Arlington, VA",13,75 ,75 ,Employer
+Trane Technologies,3.6,Software Engineer,"Bethpage, NY",10,86,139 ,Glassdoor
+Discord,4.3,Software Programmer,"Santa Clara, CA",5,88,173 ,Employer
+Tesla,4.2,Software Engineer - Innovation,"Saint Paul, MN",10,182,244 ,Glassdoor
+Microsoft,4,"Software Engineer, Ads (Quests)","San Francisco, CA",18,124,155 ,Employer
+First American Financial Corporation,3.7,"Staff Software Engineer, Backend, Factory Software","Fremont, CA",4,94,129 ,Glassdoor
+Collins Aerospace,3.5,Software Engineer II (Hybrid or Remote Possible),"Idaho Falls, ID",1,130,165 ,Employer
+Roche,4.3,Software Engineer (Customer-Facing Applications),"Arlington, VA",10,65,101 ,Glassdoor
+Qualtrics,3,Software Engineer,"Lenexa, KS",15,129,224 ,Employer
+Edward Rose & Sons,4.4,Senior Software Engineer - Digital Pathology,"Santa Clara, CA",2,161,243 ,Employer
+Michelin,5,Senior Software Development Engineer - Data Engineering Team,"Seattle, WA",8,76,107 ,Glassdoor
+"Garmin International, Inc.",4.7,Yardi Enterprise Software Support Engineer - Hybrid Remote,"Bloomfield Hills, MI",11,70,85 ,Employer
+Smart IMS,4.3,Software Engineer(Entry/Experienced) SPA,"Spartanburg, SC",26,75,150 ,Employer
+Wipro,3.9,Embedded C / Linux Software Engineer - Marine,"Olathe, KS",23,110,150 ,Employer
+Harley-Davidson,3.8,Software Engineer 2,United States,31,98,147 ,Glassdoor
+"VIZIO, Inc.",3.4,PHP Engineer,"Tampa, FL",31,74,92 ,Employer
+Geneva Technologies Inc.,3.4,Associate Design Engineer - Software V&V,"Wauwatosa, WI",31,8,12 ,Employer
+ElectronX,4.2,Senior Software Engineer,"Dallas, TX",5,90,131 ,Employer
+Camelot Integrated Solutions Inc.,3.7,Software Engineer,"Monument, CO",4,120,150 ,Employer
+"JRC Integrated Systems, LLC",3.7,Experienced: Core Infrastructure Software Engineer,Remote,3,126,237 ,Employer
+Sabre Engineering,3.5,Software Developer (Job Code 001),"Houston, TX",31,50,78 ,Glassdoor
+Thermoflow,4.2,Software Engineer,"Dahlgren, VA",31,94,117 ,Glassdoor
+Fanatics Inc.,3.5,JR. SOFTWARE ENGINEER,"Columbia, MD",2,185,200 ,Employer
+"Twitch Interactive, Inc.",3.5,"Computer Science, Software Engineers, Programmers","Jacksonville, FL",31,103,149 ,Employer
+Adtran,3.4,Sr Software Engineer,"New York, NY",31,109,141 ,Glassdoor
+Oncorre,3.8,Software Development Engineer,"Seattle, WA",5,76,116 ,Glassdoor
+NMG Technology Services,3.8,Senior Software Engineer,Oregon,5,37,82 ,Employer
+Captivation Software,3.7,Software Engineer,"Bridgewater, NJ",31,129,159 ,Glassdoor
+Invisible Technologies,3.7,Software Engineer,"Brooklyn, NY",31,80,111 ,Glassdoor
+Metas Solutions,4.1,Software Engineer 2 - DevOps,"Annapolis Junction, MD",31,95,133 ,Glassdoor
+"GAP Solutions, Inc.",4,Senior Software Engineer - Platform,Remote,16,130,140 ,Employer
+Independent Software,4.2,Software Quality Assurance Engineer & Tester,"Atlanta, GA",2,81,118 ,Glassdoor
+InterImage,4.1,Software QA Engineer and Tester,"Atlanta, GA",1,120,150 ,Employer
+Tickets.com,5,"Software Integration Engineer, Junior","Fort Meade, MD",31,180,260 ,Employer
+Adobe,4.9,2251 Java & NiFi Software Engineer,"Annapolis Junction, MD",18,86,111 ,Glassdoor
+Tesla,4.2,Senior Software Development Engineer,"San Jose, CA",11,74,109 ,Glassdoor
+CVS Health,4.1,"Senior FullStack Software Engineer (hybrid - Andover, MA)","Andover, MA",6,108,116 ,Employer
+Space Systems Integration,3,"Sr. Software Engineer, Backend, Factory Software","Fremont, CA",4,103,146 ,Glassdoor
+Cash App,4.5,Full-Stack Software Developer,"Hartford, CT",17,89,128 ,Glassdoor
+Annapurna Labs (U.S.) Inc.,5,Software Engineer,"Albuquerque, NM",31,84 ,84 ,Employer
+Index Engines Inc.,3.9,"Software Engineer, Incentive","Seattle, WA",3,144,198 ,Employer
+Ford Motor Company,4.4,"Software Dev Engineer - Machine Learning Apps, Accelerator","Cupertino, CA",3,160,321 ,Employer
+Q9Software,4.1,React Software Engineer,Colorado,31,97,155 ,Glassdoor
+Squarespace,3.8,Software Engineer,"Dearborn, MI",31,120,290 ,Employer
+"Advanced Micro Devices, Inc",3.4,Software Developer,"Germantown, MD",31,87,126 ,Glassdoor
+InterImage,3.7,"Senior Software Engineer, User Platform (Java)",United States,5,129,224 ,Employer
+"Flow Systems, Inc",3.4,Software Development Engineer - AI/ML,"San Jose, CA",31,103,141 ,Employer
+OpenAI,4.6,2128 Software Engineer 1 (Java Focused),"Annapolis Junction, MD",18,135,155 ,Employer
+Teradyne,3.8,Software Engineer,"Berthoud, CO",3,65,118 ,Employer
+Meta,2.9,"Senior Software Engineer, Search Evaluations","San Francisco, CA",6,80,94 ,Employer
+Yellow Duck Technologies Inc.,4.3,Software Performance Engineer,"North Reading, MA",18,104,348 ,Employer
+Workday,4,Software Engineer - Camera (Technical Leadership),"Redmond, WA",3,300,450 ,Employer
+Ops Tech Alliance,4.2,Cleared Junior Software Engineer,"Annapolis Junction, MD",15,90,126 ,Glassdoor
+CDK Global,3.7,Principal Software Engineer,"Seattle, WA",31,78,102 ,Glassdoor
+IAB Solutions LLC,3.7,Software Engineer Level 3,"Fort Meade, MD",31,110,154 ,Employer
+General Assembly,4.2,Associate Software Engineer,"Austin, TX",5,87,171 ,Employer
+Delta Dental Ins.,4.3,Senior Software Engineer,Whitehall Township,11,125,160 ,Employer
+Cotiviti,4.4,Software Engineer Instructor,"Denver, CO",31,83,124 ,Employer
+BOEING,4.1,Senior Software Engineer,"Alpharetta, GA",1,74,98 ,Glassdoor
+Braum's,3.9,Sr. DevOps Engineer,Remote,2,102,159 ,Employer
+Cummings Aerospace Inc,2.5,Software Engineer - Mid Level,"Annapolis Junction, MD",17,115,165 ,Employer
+T.M. Bier & Associates,4.4,Senior Software Engineer,"Oklahoma City, OK",6,108,216 ,Employer
+Zelis,3.9,Software Engineer-Mid Level,"Largo, FL",3,90,145 ,Employer
+TikTok,3.7,Software Engineer (BMS),United States,9,68,104 ,Glassdoor
+Eaton,3.5,Senior Software Engineer - C# & Rust,New Jersey,3,72,108 ,Employer
+CVS Health,3,"Frontend Software Engineer Graduate, TikTok Infrastructure - 2025 Start (BS/MS)","San Jose, CA",10,69,120 ,Glassdoor
+Zoox,3.7,Eaton Development Program: Engineering Technology - Software,"Peachtree City, GA",5,72,127 ,Glassdoor
+Radiance Technologies,3.9,Software Development Engineer,"Hartford, CT",31,158,205 ,Employer
+Boston Consulting Group,4.2,Senior Fullstack Software Engineer - Perception Metrics Platform,"San Francisco, CA",19,100,160 ,Employer
+Neurable,4.4,"AI Software Engineer, Campus, United States - BCG X","Los Angeles, CA",4,130,210 ,Employer
+ASM International,3.4,"Software Engineer - C#, C++","Lawrenceville, GA",31,115,159 ,Glassdoor
+Galvion,4,Senior Software Engineer,"Boston, MA",9,138,192 ,Glassdoor
+Prophet Software,3.6,Field Software Support Engineer,"Hillsboro, OR",31,89,129 ,Glassdoor
+Ansira,4.1,Associate Software Engineer (on-site),"Portsmouth, NH",1,130,150 ,Employer
+Elder Research,4.7,Software Developer,"Westlake Village, CA",16,177,251 ,Employer
+3 Reasons Consulting,3.9,Full Stack Software Engineer,Washington State,11,100,158 ,Glassdoor
+"AB2 Consulting, Inc.",3.2,Backend Software Engineer,"Fort George G Meade, MD",31,168,253 ,Employer
+University of Maryland,4.1,Software Engineer II,"San Diego, CA",31,167,296 ,Employer
+CPI Card Group,3.6,"Software Development Engineer in Test (SDET) / Okemos, MI (Hybrid)","Okemos, MI",10,136,200 ,Employer
+Walmart Advanced Systems and Robotics,4.1,Software Process Engineer,"Fort Wayne, IN",31,118,142 ,Employer
+Fanatics Inc.,3.5,Software Engineer,"Boise, ID",12,109,219 ,Employer
+GE HEALTHCARE,4,Senior Software Engineer – Emulation,"Andover, MA",25,64,113 ,Glassdoor
+NORC at the University of Chicago,4.1,"Software Engineer II, Android",United States,31,104,166 ,Employer
+WSSC Water,5,Software Engineer,"Washington, DC",31,181,212 ,Employer
+RVO Health,4,Cloud Engineer,"Chicago, IL",5,91,119 ,Glassdoor
+Wisenbaker Builder Services,3.8,"Engineering Software Administrator (e-Builder, Primavera P6)","Laurel, MD",2,70,115 ,Employer
+Optum,3,2025 Early Career Program: Software Engineering,"Charlotte, NC",4,124,211 ,Employer
+SoFi,3.9,CAD Software Engineer (Cabinets),"Hillsboro, TX",12,161,253 ,Employer
+Fanatics Inc.,4.1,"Senior AI/ML Software Engineer, Java - Remote","Eden Prairie, MN",3,90,140 ,Employer
+Micron,3.4,"Staff Software Engineer, At Work","Seattle, WA",2,123,175 ,Employer
+Boeing,3.5,Software Engineer II,"New York, NY",18,81,131 ,Glassdoor
+bellelynn,3.6,IT Software Engineer,"Boise, ID",31,77,104 ,Glassdoor
+Bertrandt,3.8,Software Engineer 3 - Front End (contract),"El Segundo, CA",3,125,208 ,Employer
+Amazon.com Services LLC,3.7,Sr Software Engineer,"Columbia, MD",3,80,113 ,Glassdoor
+Salesforce,4,Automotive Software Engineer,"Sterling Heights, MI",31,129,224 ,Employer
+Ford Motor Company,4.2,"Front End Engineer, Sponsored Brands - Fixed","New York, NY",4,92,133 ,Glassdoor
+EAI Technologies,3.8,Software Engineering LMTS,"Bellevue, WA",4,105,130 ,Glassdoor
+Mahlet,4.1,Software Engineer - Global Order Bank,"Dearborn, MI",16,62,89 ,Glassdoor
+New River Systems Corporation,4.4,Physics/Math Graduate - Entry Level Software Developer,"Vienna, VA",31,110,145 ,Employer
+REV Robotics,4.6,Software Engineer,"Burtonsville, MD",16,116,128 ,Employer
+"IntelliGenesis, LLC",4.1,OneStream Software Systems Engineer,United States,17,111,184 ,Employer
+Enersys,3.6,SENIOR SOFTWARE ENGINEER,"Carrollton, TX",5,138,297 ,Employer
+University of Washington,4.7,Full Stack Software Engineer Level 1,"Arlington, VA",31,109,145 ,Glassdoor
+Hewlett Packard,3.8,Product Engineer I,"Longmont, CO",1,97,133 ,Glassdoor
+Movius Interactive Corporation,3.4,SOFTWARE ENGINEER,"Seattle, WA",31,100,145 ,Employer
+Noblis,4.1,Cloud Software Development Engineer,"Fort Collins, CO",11,86,129 ,Glassdoor
+CEDENT,3.7,Software Engineer - Backend Voice,"Fremont, CA",1,53,96 ,Glassdoor
+Bank of America,3.5,Software Engineer (All Levels),"McLean, VA",31,75,131 ,Employer
+LinQuest Corporation,4.3,"Software System Engineer (C++, JAVA background)","Warren, MI",31,119,173 ,Glassdoor
+Hewlett Packard,3.5,Software Engineer II,"Charlotte, NC",3,97,126 ,Glassdoor
+Oracle,4,Ground Software Engineer,Virginia,11,84,106 ,Glassdoor
+Federal Reserve Bank of Boston,4.1,Experienced Front-End Engineer,"Fort Collins, CO",14,81,109 ,Glassdoor
+Collins Aerospace,3.5,Software Developer,"Austin, TX",2,166,228 ,Employer
+Apriva,3.9,Full-Stack Software Engineer – Digital Money and Payments Research & Development,"Boston, MA",31,154,279 ,Employer
+ASEC,3.9,Software Engineering Co-op (Summer/Fall 2025) (Onsite),"Cedar Rapids, IA",2,115,154 ,Employer
+T. Rowe Price,4.6,Software Engineer IV,"Phoenix, AZ",27,66,109 ,Glassdoor
+S&S Activewear LLC,3.8,Software Engineer,"Patuxent River, MD",16,116,204 ,Employer
+Peterson Technologies,4,Software Engineer,"Owings Mills, MD",23,102,150 ,Glassdoor
+"LongPath Technologies, Inc.",3.7,Senior Software Engineer (Hybrid Available),"Bolingbrook, IL",22,139,184 ,Glassdoor
+Gradient,4,Mid Level Software Engineer,"Hanover, MD",31,94,118 ,Glassdoor
+Amazon.com Services LLC,4.2,Senior Software Engineer,"Boulder, CO",18,94,136 ,Glassdoor
+ENVISN INCORPORATED,3.7,Senior Software Engineer,"Burlingame, CA",2,126,265 ,Employer
+Intersoft Data Labs,3.5,"Software Development Engineer II, Sort Tech","Tempe, AZ",3,100,135 ,Glassdoor
+Digital Insight Printing,4.1,Software Quality Assurance (Tester) Engineer,"Indianola, PA",9,175,209 ,Employer
+Teradyne,3.6,Software Engineer (Onsite),"Columbia, MD",25,248,385 ,Employer
+Beshenich Muir & Associates Llc,4.6,Magento Developer,Remote,1,91,152 ,Employer
+Powermind Solutions,4.6,Software Machine Learning Engineer,"North Reading, MA",3,129,193 ,Employer
+Plaid,3.7,Software Systems Engineer,"Fort Belvoir, VA",31,98,135 ,Glassdoor
+"Grammarly, Inc.",3.2,Software Developer,Georgia,4,114,149 ,Glassdoor
+ShipperHQ,4,Software Engineer - Credit,"San Francisco, CA",31,130,236 ,Employer
+Bryn Neil,3.6,"Software Engineer, Back-End",United States,31,144,288 ,Employer
+DCS Corp,3.9,Sr. Software Engineer - Site Reliability,"Austin, TX",16,49,84 ,Glassdoor
+Bank of America,3.4,Cleared Software Engineer,"Denver, CO",3,129,224 ,Employer
+"Amazon Web Services, Inc.",3.8,Software Developer,Maryland,3,118,184 ,Glassdoor
+"Bio-Rad Laboratories, Inc.",4.1,Data Center Services - Software Engineer,"Plano, TX",8,86,116 ,Glassdoor
+"Audacy, Inc.",4.8,"Software Dev Engineer, L5 , SFSC Integrations","Seattle, WA",23,124,234 ,Employer
+CyberKorp,4.2,Software Developer in Test,"Hercules, CA",10,80,119 ,Employer
+Leidos,3.5,Senior Software Engineer,"Denver, CO",4,88 ,88 ,Employer
+Boeing Intelligence & Analytics,3.4,"Software Developers – Multiple openings – Bloomingdale, IL",United States,31,55 ,55 ,Employer
+Tesla,4.1,Junior Java Software Engineer,"Fort Meade, MD",31,234,284 ,Employer
+OpenAI,3.1,Apprentice ETL Software Engineer,"Elkridge, MD",31,160,385 ,Employer
+NCR Atleos,3.9,"Software Engineer, Tool & Infrastructure, Reliability & Test","Palo Alto, CA",1,222 ,222 ,Employer
+Electronic Warfare Associates,3.8,"Software Engineer, Engineering Acceleration","San Francisco, CA",5,82,118 ,Glassdoor
+"BillGO, Inc.",3.3,ATM Software Engineer (Level III),"Frisco, TX",31,69,107 ,Glassdoor
+Genesys,3.6,Software Engineer,"Mount Laurel, NJ",31,95,143 ,Employer

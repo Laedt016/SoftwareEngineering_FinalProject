@@ -1,8 +1,10 @@
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
+import 'dart:io';
+import 'package:csv/csv.dart';
 
 
-class JobPosting {
+class Job {
   final String companyName;
   final double companyRating;
   final String jobTitle;
@@ -14,7 +16,7 @@ class JobPosting {
 
   
 
-  JobPosting({
+  Job({
     required this.companyName, 
     required this.companyRating, 
     required this.jobTitle, 
@@ -29,7 +31,35 @@ class JobPosting {
   static final _auth = FirebaseAuth.instance;
 
 
-  static Future<List<JobPosting>> fetchRecipes() async {
+Future<List<Job>> loadJobsFromCsv(String filePath) async {
+  // 1. Read the file content
+  final csvString = await File(filePath).readAsString();
+
+  // 2. Parse CSV string into a 2D list of rows and columns
+  final List<List<dynamic>> rows = csv.decode(csvString);
+
+  // 3. Skip the header row (index 0) and convert each row into a Job object
+  return rows
+      .skip(1)
+      .map((row) => Job.fetchJobs_fromCsv(row))
+      .toList();
+}
+
+  // Factory constructor to initialize the object from a parsed CSV row
+  factory Job.fetchJobs_fromCsv(List<dynamic> row) { // the index is the column
+    return Job(
+      companyName: row[0].toString(),
+      companyRating: (row[1] as num).toDouble(),
+      jobTitle: row[2].toString(),
+      jobLocation: row[3].toString(),
+      postAge: (row[4] as num).toInt(),
+      salaryLowEst: (row[5] as num).toDouble(),
+      salaryHighEst: (row[6] as num).toDouble(),
+      estimateSource: row[7].toString(),
+    );
+  }
+  
+  static Future<List<Job>> fetchJobs_fromFirestore() async {
     final userId = _auth.currentUser?.uid;
     if (userId == null) return [];
 
@@ -40,7 +70,7 @@ class JobPosting {
 
     return snapshot.docs.map((doc) {
       final data = doc.data();
-      return JobPosting(
+      return Job(
         companyName: data['companyName'],
         companyRating: (data['companyRating'] as num).toDouble(),
         jobTitle: data['jobTitle'],
@@ -53,7 +83,7 @@ class JobPosting {
       }).toList();
     }
 
-    static Future<void> addJobPosting(String companyName, double companyRating, String jobTitle, String jobLocation, int postAge, double salaryLowEst, double salaryHighEst, String estimateSource) async {
+    static Future<void> addJob_toFirestore(String companyName, double companyRating, String jobTitle, String jobLocation, int postAge, double salaryLowEst, double salaryHighEst, String estimateSource) async {
 
       final newRef = _firestore.collection('jobPostings').doc();
       await newRef.set({
