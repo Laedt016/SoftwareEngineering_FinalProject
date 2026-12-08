@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../presenters/course_presenter.dart';
+import '../presenters/job_posting_presenter.dart';
 import '../widgets/add_fab.dart';
 
 class CourseListScreen extends StatefulWidget {
@@ -10,38 +10,38 @@ class CourseListScreen extends StatefulWidget {
 }
 
 class _CourseListScreenState extends State<CourseListScreen> {
-    final CoursePresenter presenter = CoursePresenter();
+    final JobPostingPresenter presenter = JobPostingPresenter();
     bool _isLoading = true;
 
     @override
     void initState() {
         super.initState();
-        _loadCourses();
+        _loadJobPostings();
     }
 
-    Future<void> _loadCourses() async {
-        await presenter.loadCourses();
+    Future<void> _loadJobPostings() async {
+        await presenter.loadJobPostings();
         setState(() => _isLoading = false);
     }
 
     void _showAddCourseDialog() {
-        String name = '';
-        String? description;
+        String jobTitle = '';
+        String? companyName;
         showDialog(
             context: context,
             builder: (context) {
                 return AlertDialog(
-                    title: const Text('Add Course'),
+                    title: const Text('Add Job Posting'),
                     content: Column(
                         mainAxisSize: MainAxisSize.min,
                         children: [
                             TextField(
-                                decoration: const InputDecoration(labelText: 'Course Name'),
-                                onChanged: (value) => name = value,
+                                decoration: const InputDecoration(labelText: 'Job Title'),
+                                onChanged: (value) => jobTitle = value,
                             ),
                             TextField(
-                                decoration: const InputDecoration(labelText: 'Description (optional)'),
-                                onChanged: (value) => description = value,
+                                decoration: const InputDecoration(labelText: 'Company Name'),
+                                onChanged: (value) => companyName = value,
                             ),
                         ],
                     ),
@@ -52,8 +52,8 @@ class _CourseListScreenState extends State<CourseListScreen> {
                         ),
                         TextButton(
                             onPressed: () async {
-                                if(name.trim().isNotEmpty) {
-                                    await presenter.addCourse(name.trim(), description);
+                                if(jobTitle.trim().isNotEmpty) {
+                                    await presenter.addJobPosting(companyName ?? '', 0.0, jobTitle.trim(), '', 0, 0.0, 0.0, '');
                                     setState(() {});
                                     Navigator.pop(context);
                                 }
@@ -68,23 +68,20 @@ class _CourseListScreenState extends State<CourseListScreen> {
 
     @override
     Widget build (BuildContext context) {
-        final courses = presenter.courses;
+        final jobs = presenter.jobPostings;
 
         return Scaffold(
-            appBar: AppBar(title: const Text('Courses')),
+            appBar: AppBar(title: const Text('Jobs')),
             body: 
                 _isLoading
                     ? const Center(child: CircularProgressIndicator())
                     : ListView.builder(
-                      itemCount: courses.length,
+                      itemCount: jobs.length,
                       itemBuilder: (context, index) {
-                          final course = courses[index];
+                          final job = jobs[index];
                           return ListTile(
-                              title: Text(course.name),
-                              subtitle: 
-                                course.description != null 
-                                  ? Text(course.description!) 
-                                  : null,
+                              title: Text(job.jobTitle),
+                              subtitle: Text(job.companyName),
                           );
                       },
                   ),
