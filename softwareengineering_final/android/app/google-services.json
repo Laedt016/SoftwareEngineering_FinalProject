@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "193893722249",
+    "project_id": "jobsmarketsalaries",
+    "storage_bucket": "jobsmarketsalaries.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:193893722249:android:07e5365e68e4eeb7a8be58",
+        "android_client_info": {
+          "package_name": "com.example.softwareengineering_final"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgAUa5PrGzWJU_BA1BlMy3qo-IgLGEPU0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
