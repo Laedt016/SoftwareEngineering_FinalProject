@@ -2,6 +2,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'dart:io';
 import 'package:csv/csv.dart';
+import 'package:flutter/services.dart' show rootBundle;
 
 
 class Job {
@@ -97,4 +98,16 @@ class Job {
         'estimateSource': estimateSource,
       });
     }
+    
+}
+
+
+class ItemRepository {
+  Future<List<Job>> fetchItemsFromCsv(String assetPath) async {
+    final rawData = await rootBundle.loadString(assetPath);
+   List<List<dynamic>> listData = csv.decode(rawData);
+
+    // Skip the header row (index 0) and map remaining rows to Job objects
+    return listData.skip(1).map((row) => Job.fetchJobs_fromCsv(row)).toList();
+  }
 }

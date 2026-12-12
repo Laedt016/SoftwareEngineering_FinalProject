@@ -1,91 +1,90 @@
+// item_screen.dart
 import 'package:flutter/material.dart';
-import '../presenters/job_presenter.dart';
-import '../widgets/add_fab.dart';
+import '../presenters/contracts.dart';
+import '../presenters/item_presenter.dart';
+import '../models/job.dart'; // Only imported here if you instantiate the repository inside initState; ideally injected via DI.
 
 class CourseListScreen extends StatefulWidget {
-    const CourseListScreen({super.key});
+  const CourseListScreen({super.key});
 
-    @override
-    State<CourseListScreen> createState() => _CourseListScreenState();
+  @override
+  State<CourseListScreen> createState() => _CourseListScreenState();
 }
 
-class _CourseListScreenState extends State<CourseListScreen> {
-    final JobPresenter presenter = JobPresenter();
-    bool _isLoading = true;
+class _CourseListScreenState extends State<CourseListScreen> implements ViewContract {
+  late PresenterContract _presenter;
+  
+  bool _isLoading = false;
+  String? _errorMessage;
+  List<ItemViewData> _items = [];
 
-    @override
-    void initState() {
-        super.initState();
-        _loadJobs();
+  @override
+  void initState() {
+    super.initState();
+    // Initialize Presenter (In larger apps, inject this via constructor or get_it)
+    _presenter = ItemPresenter(this, ItemRepository()) as PresenterContract;
+    _presenter.loadItems();
+  }
+
+  @override
+  void showLoading() {
+    setState(() {
+      _isLoading = true;
+      _errorMessage = null;
+    });
+  }
+
+  @override
+  void hideLoading() {
+    setState(() {
+      _isLoading = false;
+    });
+  }
+
+  @override
+  void displayItems(List<ItemViewData> items) {
+    setState(() {
+      _items = items;
+    });
+  }
+
+  @override
+  void showError(String message) {
+    setState(() {
+      _errorMessage = message;
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('CSV Items (MVP)')),
+      body: _buildBody(),
+    );
+  }
+
+  Widget _buildBody() {
+    if (_isLoading) {
+      return const Center(child: CircularProgressIndicator());
     }
 
-    Future<void> _loadJobs() async {
-        await presenter.loadJobs_FromCsv('C:\\Users\\GradleTest\\Documents\\SoftwareEngineering_Final\\softwareengineering_final\\lib\\presenters\\job_presenter.dart');
-        setState(() => _isLoading = false);
+    if (_errorMessage != null) {
+      return Center(child: Text(_errorMessage!, style: const TextStyle(color: Colors.red)));
     }
 
-    void _showAddCourseDialog() {
-        String jobTitle = '';
-        String? companyName;
-        showDialog(
-            context: context,
-            builder: (context) {
-                return AlertDialog(
-                    title: const Text('Add Job Posting'),
-                    content: Column(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                            TextField(
-                                decoration: const InputDecoration(labelText: 'Job Title'),
-                                onChanged: (value) => jobTitle = value,
-                            ),
-                            TextField(
-                                decoration: const InputDecoration(labelText: 'Company Name'),
-                                onChanged: (value) => companyName = value,
-                            ),
-                        ],
-                    ),
-                    actions: [
-                        TextButton(
-                            onPressed: () => Navigator.pop(context),
-                            child: const Text('Cancel'),
-                        ),
-                        TextButton(
-                            onPressed: () async {
-                                if(jobTitle.trim().isNotEmpty) {
-                                    await presenter.addJob(companyName ?? '', 0.0, jobTitle.trim(), '', 0, 0.0, 0.0, '');
-                                    setState(() {});
-                                    Navigator.pop(context);
-                                }
-                            },
-                            child: const Text('Add'),
-                        ),
-                    ],
-                );
-            },
+    if (_items.isEmpty) {
+      return const Center(child: Text('No items found.'));
+    }
+
+    return ListView.builder(
+      itemCount: _items.length,
+      itemBuilder: (context, index) {
+        final item = _items[index];
+        return ListTile(
+          title: Text(item.title),
+          subtitle: Text(item.subtitle),
         );
-    }
-
-    @override
-    Widget build (BuildContext context) {
-        final jobs = presenter.jobs;
-
-        return Scaffold(
-            appBar: AppBar(title: const Text('Jobs')),
-            body: 
-                _isLoading
-                    ? const Center(child: CircularProgressIndicator())
-                    : ListView.builder(
-                      itemCount: jobs.length,
-                      itemBuilder: (context, index) {
-                          final job = jobs[index];
-                          return ListTile(
-                              title: Text(job.jobTitle),
-                              subtitle: Text(job.companyName),
-                          );
-                      },
-                  ),
-            floatingActionButton: AddFAB(onPressed: _showAddCourseDialog),
-        );
-    }
+      },
+    );
+  }
 }
