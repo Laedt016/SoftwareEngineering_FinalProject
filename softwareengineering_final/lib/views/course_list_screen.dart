@@ -1,88 +1,82 @@
-// item_screen.dart
 import 'package:flutter/material.dart';
-import '../presenters/contracts.dart';
 import '../presenters/item_presenter.dart';
-import '../models/job.dart'; // Only imported here if you instantiate the repository inside initState; ideally injected via DI.
 
-class CourseListScreen extends StatefulWidget {
-  const CourseListScreen({super.key});
+class ItemSearchScreen extends StatefulWidget {
+  const ItemSearchScreen({super.key});
 
   @override
-  State<CourseListScreen> createState() => _CourseListScreenState();
+  State<ItemSearchScreen> createState() => _ItemSearchScreenState();
 }
 
-class _CourseListScreenState extends State<CourseListScreen> implements ViewContract {
-  late PresenterContract _presenter;
-  
+class _ItemSearchScreenState extends State<ItemSearchScreen> implements ItemSearchView {
+  late final ItemSearchPresenter _presenter;
+  List<Map<String, String>> _items = [];
   bool _isLoading = false;
   String? _errorMessage;
-  List<ItemViewData> _items = [];
 
   @override
   void initState() {
     super.initState();
-    // Initialize Presenter (In larger apps, inject this via constructor or get_it)
-    _presenter = ItemPresenter(this, ItemRepository()) as PresenterContract;
-    _presenter.loadItems();
+    _presenter = ItemSearchPresenter(this);
+    _presenter.initialize();
   }
 
+  // --- ItemSearchView Contract Implementations ---
+
   @override
-  void showLoading() {
+  void showLoading() => setState(() => _isLoading = true);
+
+  @override
+  void hideLoading() => setState(() => _isLoading = false);
+
+  @override
+  void updateResults(List<Map<String, String>> displayItems) {
     setState(() {
-      _isLoading = true;
       _errorMessage = null;
+      _items = displayItems;
     });
   }
 
   @override
-  void hideLoading() {
-    setState(() {
-      _isLoading = false;
-    });
-  }
+  void showError(String message) => setState(() => _errorMessage = message);
 
-  @override
-  void displayItems(List<ItemViewData> items) {
-    setState(() {
-      _items = items;
-    });
-  }
-
-  @override
-  void showError(String message) {
-    setState(() {
-      _errorMessage = message;
-    });
-  }
+  // --- UI Build ---
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('CSV Items (MVP)')),
-      body: _buildBody(),
+      appBar: AppBar(title: const Text('CSV Search')),
+      body: Column(
+        children: [
+          Padding(
+            padding: const EdgeInsets.all(12.0),
+            child: TextField(
+              decoration: const InputDecoration(
+                labelText: 'Search',
+                prefixIcon: Icon(Icons.search),
+                border: OutlineInputBorder(),
+              ),
+              onChanged: (value) => _presenter.onSearchQueryChanged(value),
+            ),
+          ),
+          Expanded(child: _buildBody()),
+        ],
+      ),
     );
   }
 
   Widget _buildBody() {
-    if (_isLoading) {
-      return const Center(child: CircularProgressIndicator());
-    }
-
-    if (_errorMessage != null) {
-      return Center(child: Text(_errorMessage!, style: const TextStyle(color: Colors.red)));
-    }
-
-    if (_items.isEmpty) {
-      return const Center(child: Text('No items found.'));
-    }
+    if (_isLoading) return const Center(child: CircularProgressIndicator());
+    if (_errorMessage != null) return Center(child: Text(_errorMessage!));
+    if (_items.isEmpty) return const Center(child: Text('No matching items found.'));
 
     return ListView.builder(
       itemCount: _items.length,
       itemBuilder: (context, index) {
         final item = _items[index];
         return ListTile(
-          title: Text(item.title),
-          subtitle: Text(item.subtitle),
+          title: Text(item['title'] ?? ''),
+          subtitle: Text(item['subtitle'] ?? ''),
         );
       },
     );

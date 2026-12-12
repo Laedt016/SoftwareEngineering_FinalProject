@@ -17,7 +17,7 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
   final List<Widget> _screens = [
     const HomeScreen(),
     const AssignmentListScreen(),
-    const CourseListScreen(),
+    const ItemSearchScreen(),
     ProfileScreen()
   ];
 

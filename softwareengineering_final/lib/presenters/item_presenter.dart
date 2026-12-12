@@ -1,34 +1,41 @@
+import '../models/item_model.dart';
 
-import 'package:softwareengineering_final/models/job.dart';
-import 'contracts.dart';
+// View Contract: Defines what the Presenter can tell the View to do
+abstract class ItemSearchView {
+  void showLoading();
+  void hideLoading();
+  void updateResults(List<Map<String, String>> displayItems);
+  void showError(String message);
+}
 
-class ItemPresenter implements PresenterContract {
-  final ViewContract _view;
-  final ItemRepository _repository;
+// Presenter: Mediates between Model and View
+class ItemSearchPresenter {
+  final ItemSearchView _view;
+  final ItemRepository _repository = ItemRepository();
 
-  ItemPresenter(this._view, this._repository);
+  ItemSearchPresenter(this._view);
 
-  @override
-  Future<void> loadItems() async {
+  Future<void> initialize() async {
     _view.showLoading();
     try {
-      // 1. Fetch data from Model
-      final List<Job> jobs = await _repository.fetchItemsFromCsv('assets/salaries.csv');
-
-      // 2. Transform Model objects into View-safe DTOs
-      final viewDataList = jobs.map((job) {
-        return ItemViewData(
-          title: '${job.companyName} (#${job.jobTitle})',
-          subtitle: job.jobLocation,
-        );
-      }).toList();
-
-      // 3. Pass formatted data to View
-      _view.hideLoading();
-      _view.displayItems(viewDataList);
+      await _repository.loadCsvData('assets/salaries.csv');
+      onSearchQueryChanged(''); // Load initial full list
     } catch (e) {
+      _view.showError('Failed to load CSV data.');
+    } finally {
       _view.hideLoading();
-      _view.showError('Failed to load CSV data: $e');
     }
+  }
+
+  void onSearchQueryChanged(String query) {
+    final results = _repository.searchItems(query);
+    
+    // Map Model objects to primitive data so the View never touches the Model
+    final viewData = results.map((item) => {
+      'title': item.jobTitle,
+      'subtitle': item.companyName,
+    }).toList();
+
+    _view.updateResults(viewData);
   }
 }
