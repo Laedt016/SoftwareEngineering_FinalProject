@@ -31,30 +31,30 @@ class Job {
   static final _auth = FirebaseAuth.instance;
 
 
-Future<List<Job>> loadJobsFromCsv(String filePath) async {
-  // 1. Read the file content
-  final csvString = await File(filePath).readAsString();
+// Future<List<Job>> loadJobsFromCsv(String filePath) async {
+//   // 1. Read the file content
+//   final csvString = await File(filePath).readAsString();
 
-  // 2. Parse CSV string into a 2D list of rows and columns
-  final List<List<dynamic>> rows = csv.decode(csvString);
+//   // 2. Parse CSV string into a 2D list of rows and columns
+//   final List<List<dynamic>> rows = csv.decode(csvString);
 
-  // 3. Skip the header row (index 0) and convert each row into a Job object
-  return rows
-      .skip(1)
-      .map((row) => Job.fetchJobs_fromCsv(row))
-      .toList();
-}
+//   // 3. Skip the header row (index 0) and convert each row into a Job object
+//   return rows
+//       .skip(1)
+//       .map((row) => Job.fetchJobs_fromCsv(row))
+//       .toList();
+// }
 
   // Factory constructor to initialize the object from a parsed CSV row
   factory Job.fetchJobs_fromCsv(List<dynamic> row) { // the index is the column
     return Job(
       companyName: row[0].toString(),
-      companyRating: (row[1] as num).toDouble(),
+      companyRating: double.tryParse(row[1].toString()) ?? 0,
       jobTitle: row[2].toString(),
       jobLocation: row[3].toString(),
-      postAge: (row[4] as num).toInt(),
-      salaryLowEst: (row[5] as num).toDouble(),
-      salaryHighEst: (row[6] as num).toDouble(),
+      postAge: int.tryParse(row[4].toString()) ?? 0,
+      salaryLowEst: double.tryParse(row[5].toString()) ?? 0,
+      salaryHighEst: double.tryParse(row[6].toString()) ?? 0,
       estimateSource: row[7].toString(),
     );
   }
