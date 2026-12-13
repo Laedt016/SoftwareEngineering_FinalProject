@@ -1,7 +1,10 @@
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:csv/csv.dart';
 
-class Item {
+import 'package:firebase_auth/firebase_auth.dart';
+import 'package:cloud_firestore/cloud_firestore.dart';
+
+class Job {
   final String companyName;
   final double companyRating;
   final String jobTitle;
@@ -11,7 +14,7 @@ class Item {
   final double salaryHighEst;
   final String estimateSource;
 
-  Item({
+  Job({
     required this.companyName,
     required this.companyRating,
     required this.jobTitle,
@@ -23,16 +26,19 @@ class Item {
   });
 }
 
-class ItemRepository {
-  List<Item> _allItems = [];
+class JobRepository {
+  List<Job> _allJobs = [];
+
+  static final _firestore = FirebaseFirestore.instance;
+  static final _auth = FirebaseAuth.instance;
 
   Future<void> loadCsvData(String assetPath) async {
     final rawData = await rootBundle.loadString(assetPath);
    List<List<dynamic>> listData = csv.decode(rawData);
 
     // Skip header row (index 0) and map to objects
-    _allItems = listData.skip(1).map((row) {
-      return Item(
+    _allJobs = listData.skip(1).map((row) {
+      return Job(
         companyName: row[0].toString(),
         companyRating: double.parse(row[1].toString()),
         jobTitle: row[2].toString(),
@@ -45,13 +51,38 @@ class ItemRepository {
     }).toList();
   }
 
-  List<Item> searchItems(String query) {
-    if (query.isEmpty) return _allItems;
+  
+  static Future<List<Job>> loadFirestoreData() async {
+    final userId = _auth.currentUser?.uid;
+    if (userId == null) return [];
+
+    final snapshot = await _firestore
+      .collection('jobPostings')
+      // .where('title', isEqualTo: title)
+      .get();
+
+    return snapshot.docs.map((doc) {
+      final data = doc.data();
+      return Job(
+        companyName: data['companyName'],
+        companyRating: (data['companyRating'] as num).toDouble(),
+        jobTitle: data['jobTitle'],
+        jobLocation: data['jobLocation'],
+        postAge: (data['postAge'] as num).toInt(),
+        salaryLowEst: (data['salaryLowEstimate'] as num).toDouble(),
+        salaryHighEst: (data['salaryHighEstimate'] as num).toDouble(),
+        estimateSource: data['estimateSource'],
+        );
+      }).toList();
+    }
+
+  List<Job> searchJobs(String query) {
+    if (query.isEmpty) return _allJobs;
     
     final lowerQuery = query.toLowerCase();
-    return _allItems.where((item) {
-      return item.jobTitle.toLowerCase().contains(lowerQuery) ||
-             item.companyName.toLowerCase().contains(lowerQuery);
+    return _allJobs.where((job) {
+      return job.jobTitle.toLowerCase().contains(lowerQuery) ||
+             job.companyName.toLowerCase().contains(lowerQuery);
     }).toList();
   }
 }

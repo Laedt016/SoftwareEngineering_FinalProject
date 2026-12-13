@@ -1,27 +1,27 @@
 import 'package:flutter/material.dart';
 import '../presenters/item_presenter.dart';
 
-class ItemSearchScreen extends StatefulWidget {
-  const ItemSearchScreen({super.key});
+class JobSearchScreen extends StatefulWidget {
+  const JobSearchScreen({super.key});
 
   @override
-  State<ItemSearchScreen> createState() => _ItemSearchScreenState();
+  State<JobSearchScreen> createState() => _JobSearchScreenState();
 }
 
-class _ItemSearchScreenState extends State<ItemSearchScreen> implements ItemSearchView {
-  late final ItemSearchPresenter _presenter;
-  List<Map<String, String>> _items = [];
+class _JobSearchScreenState extends State<JobSearchScreen> implements JobSearchView {
+  late final JobSearchPresenter _presenter;
+  List<Map<String, String>> _jobs = [];
   bool _isLoading = false;
   String? _errorMessage;
 
   @override
   void initState() {
     super.initState();
-    _presenter = ItemSearchPresenter(this);
-    _presenter.initialize();
+    _presenter = JobSearchPresenter(this);
+    _presenter.initializeCsv(); //can be changed to initializeFirestore()
   }
 
-  // --- ItemSearchView Contract Implementations ---
+  // --- JobSearchView Contract Implementations ---
 
   @override
   void showLoading() => setState(() => _isLoading = true);
@@ -30,10 +30,10 @@ class _ItemSearchScreenState extends State<ItemSearchScreen> implements ItemSear
   void hideLoading() => setState(() => _isLoading = false);
 
   @override
-  void updateResults(List<Map<String, String>> displayItems) {
+  void updateResults(List<Map<String, String>> displayJobs) {
     setState(() {
       _errorMessage = null;
-      _items = displayItems;
+      _jobs = displayJobs;
     });
   }
 
@@ -68,15 +68,15 @@ class _ItemSearchScreenState extends State<ItemSearchScreen> implements ItemSear
   Widget _buildBody() {
     if (_isLoading) return const Center(child: CircularProgressIndicator());
     if (_errorMessage != null) return Center(child: Text(_errorMessage!));
-    if (_items.isEmpty) return const Center(child: Text('No matching items found.'));
+    if (_jobs.isEmpty) return const Center(child: Text('No matching jobs found.'));
 
     return ListView.builder(
-      itemCount: _items.length,
+      itemCount: _jobs.length,
       itemBuilder: (context, index) {
-        final item = _items[index];
+        final job = _jobs[index];
         return ListTile(
-          title: Text(item['title'] ?? ''),
-          subtitle: Text(item['subtitle'] ?? ''),
+          title: Text(job['title'] ?? ''),
+          subtitle: Text(job['subtitle'] ?? ''),
         );
       },
     );

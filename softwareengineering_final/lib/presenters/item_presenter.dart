@@ -1,21 +1,21 @@
 import '../models/item_model.dart';
 
 // View Contract: Defines what the Presenter can tell the View to do
-abstract class ItemSearchView {
+abstract class JobSearchView {
   void showLoading();
   void hideLoading();
-  void updateResults(List<Map<String, String>> displayItems);
+  void updateResults(List<Map<String, String>> displayJobs);
   void showError(String message);
 }
 
 // Presenter: Mediates between Model and View
-class ItemSearchPresenter {
-  final ItemSearchView _view;
-  final ItemRepository _repository = ItemRepository();
+class JobSearchPresenter {
+  final JobSearchView _view;
+  final JobRepository _repository = JobRepository();
 
-  ItemSearchPresenter(this._view);
+  JobSearchPresenter(this._view);
 
-  Future<void> initialize() async {
+  Future<void> initializeCsv() async {
     _view.showLoading();
     try {
       await _repository.loadCsvData('assets/salaries.csv');
@@ -28,12 +28,12 @@ class ItemSearchPresenter {
   }
 
   void onSearchQueryChanged(String query) {
-    final results = _repository.searchItems(query);
+    final results = _repository.searchJobs(query);
     
     // Map Model objects to primitive data so the View never touches the Model
-    final viewData = results.map((item) => {
-      'title': item.jobTitle,
-      'subtitle': item.companyName,
+    final viewData = results.map((job) => {
+      'title': job.jobTitle,
+      'subtitle': job.companyName,
     }).toList();
 
     _view.updateResults(viewData);
