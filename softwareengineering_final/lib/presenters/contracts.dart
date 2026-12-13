@@ -2,10 +2,12 @@
 
 // Simple DTO so the View never imports item_model.dart
 class ItemViewData {
+  final String? leading;
   final String title;
   final String subtitle;
+  final String? trailing;
 
-  ItemViewData({required this.title, required this.subtitle});
+  ItemViewData({this.leading, required this.title, required this.subtitle, this.trailing});
 }
 
 abstract class ViewContract {
@@ -17,4 +19,18 @@ abstract class ViewContract {
 
 abstract class PresenterContract {
   void loadItems();
+}
+
+enum SortAttribute { price, rating }
+
+abstract class ComparisonViewContract {
+  void showComparedItems(List<Map<String, String>> displayItems);
+  void updateSelectedAttribute(SortAttribute attribute);
+}
+
+abstract class ComparisonPresenterContract {
+  void attachView(ComparisonViewContract view);
+  void detachView();
+  void loadInitialData();
+  void onAttributeSelected(SortAttribute attribute);
 }

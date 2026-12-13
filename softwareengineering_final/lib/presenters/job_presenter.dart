@@ -1,44 +1,43 @@
-// import '../models/job.dart';
-// import 'dart:io';
-// import 'package:csv/csv.dart';
+import '../models/job_model.dart';
 
-// class JobPresenter {
-//     final List<Job> _jobs = [];
+// View Contract: Defines what the Presenter can tell the View to do
+abstract class JobSearchView {
+  void showLoading();
+  void hideLoading();
+  void updateResults(List<Map<String, String>> displayJobs);
+  void showError(String message);
+}
 
-//     List<Job> get jobs => _jobs;
+// Presenter: Mediates between Model and View
+class JobSearchPresenter {
+  final JobSearchView _view;
+  final JobRepository _repository = JobRepository();
 
-//     Future<void> loadJobs_fromFirestore() async {
-//       final fetched = await Job.fetchJobs_fromFirestore();
-//       _jobs.clear();
-//       _jobs.addAll(fetched);
-//     }
+  JobSearchPresenter(this._view);
 
+  Future<void> initializeCsv() async {
+    _view.showLoading();
+    try {
+      await _repository.loadCsvData('assets/salaries.csv');
+      onSearchQueryChanged(''); // Load initial full list
+    } catch (e) {
+      _view.showError('Failed to load CSV data.');
+    } finally {
+      _view.hideLoading();
+    }
+  }
+
+  void onSearchQueryChanged(String query) {
+    final results = _repository.searchJobs(query);
     
-// Future<List<Job>> loadJobs_FromCsv(String filePath) async {
-//   // 1. Read the file content
-//   final csvString = await File(filePath).readAsString();
+    // Map Model objects to primitive data so the View never touches the Model
+    final viewData = results.map((job) => {
+      'leading': job.jobTitle,
+      'title': job.jobTitle,
+      'subtitle': job.companyName,
+      'trailing': job.companyRating.toString(),
+    }).toList();
 
-//   // 2. Parse CSV string into a 2D list of rows and columns
-//   final List<List<dynamic>> rows = csv.decode(csvString);
-
-//   // 3. Skip the header row (index 0) and convert each row into a Job object
-//   return rows
-//       .skip(1)
-//       .map((row) => Job.fetchJobs_fromCsv(row))
-//       .toList();
-// }
-
-//     Future<void> addJob(String companyName, double companyRating, String jobTitle, String jobLocation, int postAge, double salaryLowEstimate, double salaryHighEstimate, String estimateSource) async {
-//       await Job.addJob_toFirestore(companyName, companyRating, jobTitle, jobLocation, postAge, salaryLowEstimate, salaryHighEstimate, estimateSource);
-//       _jobs.add(Job(
-//         companyName: companyName,
-//         companyRating: companyRating,
-//         estimateSource: estimateSource,
-//         jobLocation: jobLocation,
-//         jobTitle: jobTitle,
-//         postAge: postAge,
-//         salaryLowEst: salaryLowEstimate,
-//         salaryHighEst: salaryHighEstimate,
-//       ));
-//     }
-// }
+    _view.updateResults(viewData);
+  }
+}

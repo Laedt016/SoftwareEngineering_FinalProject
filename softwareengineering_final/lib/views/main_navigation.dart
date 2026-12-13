@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'home_screen.dart';
-// import 'assignment_list_screen.dart';
-import 'course_list_screen.dart';
+import 'job_search_screen.dart';
 import 'profile_screen.dart';
+import 'comparison_screen.dart';
 
 class MainNavigationScreen extends StatefulWidget {
   const MainNavigationScreen({super.key});
@@ -16,8 +16,8 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
 
   final List<Widget> _screens = [
     const HomeScreen(),
-    // const AssignmentListScreen(),
     const JobSearchScreen(),
+    const ComparisonScreen(),
     ProfileScreen()
   ];
 
@@ -42,13 +42,13 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
             icon: Icon(Icons.home),
             label: 'Home',
           ),
-          // BottomNavigationBarItem(
-          //   icon: Icon(Icons.list),
-          //   label: 'Assignments',
-          // ),
           BottomNavigationBarItem(
-            icon: Icon(Icons.book),
-            label: 'Courses',
+            icon: Icon(Icons.search),
+            label: 'Job Search',
+          ),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.search),
+            label: 'Job Comparison',
           ),
           BottomNavigationBarItem(
             icon: Icon(Icons.person),

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../presenters/item_presenter.dart';
+import '../presenters/job_presenter.dart';
 
 class JobSearchScreen extends StatefulWidget {
   const JobSearchScreen({super.key});
@@ -75,8 +75,10 @@ class _JobSearchScreenState extends State<JobSearchScreen> implements JobSearchV
       itemBuilder: (context, index) {
         final job = _jobs[index];
         return ListTile(
+          leading: CircleAvatar(child: Text(job['leading'] ?? '')),
           title: Text(job['title'] ?? ''),
           subtitle: Text(job['subtitle'] ?? ''),
+          trailing: Text(job['trailing'] ?? ''),
         );
       },
     );
