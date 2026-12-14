@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'home_screen.dart';
 import 'job_search_screen.dart';
 import 'profile_screen.dart';
-import 'comparison_screen.dart';
+import 'comparing_screen.dart';
 
 class MainNavigationScreen extends StatefulWidget {
   const MainNavigationScreen({super.key});
@@ -47,7 +47,7 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
             label: 'Job Search',
           ),
           BottomNavigationBarItem(
-            icon: Icon(Icons.search),
+            icon: Icon(Icons.book),
             label: 'Job Comparison',
           ),
           BottomNavigationBarItem(
