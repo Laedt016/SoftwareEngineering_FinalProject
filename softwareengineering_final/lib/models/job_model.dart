@@ -24,6 +24,10 @@ class Job {
     required this.salaryHighEst,
     required this.estimateSource,
   });
+
+
+  // Calculated attribute (Getter)
+  double get salaryMedianEst => (salaryLowEst + salaryHighEst) / 2;
 }
 
 class JobRepository {
@@ -50,6 +54,21 @@ class JobRepository {
       );
     }).toList();
   }
+
+  
+    // static Future<void> updateCompletionStatus(int index, List<Job> currentJobs) async {
+    //   final userId = _auth.currentUser?.uid;
+    //   if (userId == null || index < 0 || index >= currentJobs.length) return;
+
+    //   final snapshot = await _db.child('assignments/$userId').get();
+    //   if (snapshot.exists) {
+    //     final data = Map<String, dynamic>.from(snapshot.value as Map);
+    //     final entry = data.entries.elementAt(index);
+    //     final ref = _db.child('assignments/$userId/${entry.key}');
+    //     final updatedStatus = !currentJobs[index].isCompleted;
+    //     await ref.update({'isCompleted': updatedStatus});
+    //     }
+    //   }
 
   
   static Future<List<Job>> loadFirestoreData() async {

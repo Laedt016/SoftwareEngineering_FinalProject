@@ -23,6 +23,8 @@ class ProductItem {
     required this.estimateSource,
   });
 
+  // Calculated attribute (Getter)
+  double get salaryMedianEst => (salaryLowEst + salaryHighEst) / 2;
 
 
   factory ProductItem.fromCsvRow(List<dynamic> row) {
