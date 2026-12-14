@@ -47,6 +47,7 @@ class _ShortGoalScreenState extends State<ShortGoalScreen> {
               content: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
+                  const SizedBox(height: 12),
                   TextField(
                     decoration: const InputDecoration(
                       hintText: 'Enter goal',
@@ -65,21 +66,26 @@ class _ShortGoalScreenState extends State<ShortGoalScreen> {
                 ],
               ),
               actions: [
-                TextButton(
-                  onPressed: () => Navigator.pop(context),
-                  child: const Text('Cancel'),
-                ),
-                TextButton(
-                  onPressed: () async {
-                    if (newGoalTitle.trim().isNotEmpty) {
-                      await _shortGoalPresenter.addShortGoal(
-                        newGoalTitle.trim(),
-                      );
-                      setState(() {});
-                      Navigator.pop(context); //Close dialog
-                    }
-                  },
-                  child: const Text('Add'),
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.center, // Centers the buttons horizontally
+                  children: [
+                    TextButton(
+                      onPressed: () => Navigator.pop(context),
+                      child: const Text('Cancel'),
+                    ),
+                    TextButton(
+                      onPressed: () async {
+                        if (newGoalTitle.trim().isNotEmpty) {
+                          await _shortGoalPresenter.addShortGoal(
+                            newGoalTitle.trim(),
+                          );
+                          setState(() {});
+                          Navigator.pop(context); //Close dialog
+                        }
+                      },
+                      child: const Text('Add'),
+                    ),
+                  ],
                 ),
               ],
             );
