@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../models/comparison_model.dart';
 import '../presenters/city_presenter.dart';
+import 'package:collection/collection.dart';
 
 class GroupListScreen extends StatefulWidget {
   const GroupListScreen({super.key});
@@ -61,7 +62,7 @@ class _GroupListScreenState extends State<GroupListScreen>
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Categories')),
+      appBar: AppBar(title: const Text('Average Salary by City')),
       body: _buildBody(),
     );
   }
@@ -82,13 +83,31 @@ class _GroupListScreenState extends State<GroupListScreen>
       itemBuilder: (context, index) {
         final groupName = groupKeys[index];
         final itemsInGroup = _groupedItems[groupName]!;
+        final double avgSalary = itemsInGroup.isEmpty
+            ? 0.0 
+            : itemsInGroup.map((p) => p.salaryMedianEst).average;
 
         return Padding(
-          padding: const EdgeInsets.only(bottom: 12),
+          padding: const EdgeInsets.only(bottom: 6),
           child: ElevatedButton(
-            // Delegate button press to the Presenter
             onPressed: () => _presenter.onGroupSelected(groupName, itemsInGroup),
-            child: Text('$groupName (${itemsInGroup.length})'),
+            style: ElevatedButton.styleFrom(
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+              // Optional: ensure the button takes up the full available width
+              minimumSize: const Size(double.infinity, 48), 
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(6), // Rounded corners
+              ),
+            ),
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                Text(groupName), // Left side (in LTR)
+                Text('${avgSalary.toStringAsFixed(0)}K')
+              ],
+            ),
+            // child: Text('$groupName (${itemsInGroup.length})'),
+            // Delegate button press to the Presenter
           ),
         );
       },
@@ -117,11 +136,42 @@ class GroupDetailScreen extends StatelessWidget {
         itemBuilder: (context, index) {
           final item = items[index];
           return ListTile(
-            title: Text(item.jobTitle),
-            subtitle: Text('Avg Salary: ${item.salaryMedianEst.toStringAsFixed(2)}'),
+          title: Text(item.jobTitle, style: TextStyle(fontWeight: FontWeight.bold)),
+          subtitle: Padding(
+            padding: const EdgeInsets.only(top: 2.0),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch, // Makes boxes full-width
+              children: [
+                // _buildInfoBox('Company Rating: ${item.companyName}, ★${item.companyRating}', 14),
+                // const SizedBox(height: 6), // Space between boxes
+                _buildInfoBox(item.companyName, 16, true),
+                _buildInfoBox('Company Rating: ${item.companyRating} ★', 14, false),
+                _buildInfoBox('Salary: \$${item.salaryLowEst.toStringAsFixed(0)}K - \$${item.salaryHighEst.toStringAsFixed(0)}K', 14, false),
+                _buildInfoBox('Posted ${item.postAge} days ago', 14, false),
+              ],
+            ),
+          ),
+
+            // subtitle: Text('Avg Salary: ${item.salaryMedianEst.toStringAsFixed(2)}'),
           );
         },
       ),
     );
   }
+Widget _buildInfoBox(String text, double fontSize, bool isBold) {
+  return Container(
+    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 1),
+    decoration: BoxDecoration(
+      borderRadius: BorderRadius.circular(6),
+    ),
+    child: Text(
+      text, 
+      style: TextStyle(
+        color: isBold ? Colors.black87 : null, // Text color
+        fontSize: fontSize, 
+        fontWeight: isBold ? FontWeight.bold : FontWeight.normal
+      )
+    ),
+  );
+}
 }
