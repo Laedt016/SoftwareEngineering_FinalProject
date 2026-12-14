@@ -3,6 +3,7 @@ import 'home_screen.dart';
 import 'job_search_screen.dart';
 import 'profile_screen.dart';
 import 'city_screen.dart';
+import 'short_goal_screen.dart';
 
 class MainNavigationScreen extends StatefulWidget {
   const MainNavigationScreen({super.key});
@@ -18,6 +19,7 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
     const HomeScreen(),
     const JobSearchScreen(),
     const GroupListScreen(),
+    const ShortGoalScreen(),
     ProfileScreen()
   ];
 
@@ -49,6 +51,10 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
           BottomNavigationBarItem(
             icon: Icon(Icons.book),
             label: 'City Comparison',
+          ),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.check_circle),
+            label: 'Short Goals',
           ),
           BottomNavigationBarItem(
             icon: Icon(Icons.person),
