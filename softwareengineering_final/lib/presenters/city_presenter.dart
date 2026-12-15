@@ -1,18 +1,18 @@
-import '../models/city_model.dart';
+import '../models/job_model.dart';
 
 // Implemented by the View (Flutter Widget)
 abstract class GroupViewContract {
   void showLoading();
   void hideLoading();
-  void showGroups(Map<String, List<JobItem>> groupedItems);
+  void showGroups(Map<String, List<Job>> groupedItems);
   void showError(String message);
-  void navigateToDetail(String groupName, List<JobItem> items);
+  void navigateToDetail(String groupName, List<Job> items);
 }
 
 // Implemented by the Presenter
 abstract class GroupPresenterContract {
   void loadAndGroupItems();
-  void onGroupSelected(String groupName, List<JobItem> items);
+  void onGroupSelected(String groupName, List<Job> items);
 }
 
 
@@ -29,7 +29,7 @@ class GroupPresenter implements GroupPresenterContract {
       final jobs = await _repository.loadJobsFromCsv('assets/salaries.csv');
       
       // Group items by the 'category' attribute
-      final Map<String, List<JobItem>> grouped = {};
+      final Map<String, List<Job>> grouped = {};
       for (var job in jobs) {
         grouped.putIfAbsent(job.jobLocation, () => []).add(job);
       }
@@ -43,7 +43,7 @@ class GroupPresenter implements GroupPresenterContract {
   }
 
   @override
-  void onGroupSelected(String groupName, List<JobItem> items) {
+  void onGroupSelected(String groupName, List<Job> items) {
     // Delegate navigation back to the View
     _view.navigateToDetail(groupName, items);
   }

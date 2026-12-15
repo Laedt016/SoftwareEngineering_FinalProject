@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../models/city_model.dart';
+import '../models/job_model.dart';
 import '../presenters/city_presenter.dart';
 import 'package:collection/collection.dart';
 
@@ -15,7 +15,7 @@ class _GroupListScreenState extends State<GroupListScreen>
   late GroupPresenterContract _presenter;
   bool _isLoading = false;
   String? _errorMessage;
-  Map<String, List<JobItem>> _groupedItems = {};
+  Map<String, List<Job>> _groupedItems = {};
 
   @override
   void initState() {
@@ -37,7 +37,7 @@ class _GroupListScreenState extends State<GroupListScreen>
   void showError(String message) => setState(() => _errorMessage = message);
 
   @override
-  void showGroups(Map<String, List<JobItem>> groupedItems) {
+  void showGroups(Map<String, List<Job>> groupedItems) {
     setState(() {
       _groupedItems = groupedItems;
       _errorMessage = null;
@@ -45,7 +45,7 @@ class _GroupListScreenState extends State<GroupListScreen>
   }
 
   @override
-  void navigateToDetail(String groupName, List<JobItem> items) {
+  void navigateToDetail(String groupName, List<Job> items) {
     Navigator.push(
       context,
       MaterialPageRoute(
@@ -119,7 +119,7 @@ class _GroupListScreenState extends State<GroupListScreen>
 
 class GroupDetailScreen extends StatelessWidget {
   final String groupName;
-  final List<JobItem> items;
+  final List<Job> items;
 
   const GroupDetailScreen({
     super.key,

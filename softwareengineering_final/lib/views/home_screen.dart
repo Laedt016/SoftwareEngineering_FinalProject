@@ -8,7 +8,7 @@ class HomeScreen extends StatelessWidget{
     return Scaffold(
       body: Center(
         child: Text(
-          'Welcome to Homework Tracker!',
+          'Happy Job Hunting!',
           style: TextStyle(fontSize:24,fontWeight: FontWeight.bold),
         ),
       )

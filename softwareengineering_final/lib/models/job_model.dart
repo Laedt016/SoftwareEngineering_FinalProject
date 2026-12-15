@@ -24,10 +24,21 @@ class Job {
     required this.salaryHighEst,
     required this.estimateSource,
   });
-
-
   // Calculated attribute (Getter)
   double get salaryMedianEst => (salaryLowEst + salaryHighEst) / 2;
+
+  factory Job.fromCsvRow(List<dynamic> row) {
+    return Job(
+      companyName: row[0].toString(),
+      companyRating: double.tryParse(row[1].toString()) ?? 0.0,
+      jobTitle: row[2].toString(),
+      jobLocation: row[3].toString(),
+      postAge: int.tryParse(row[4].toString()) ?? 0,
+      salaryLowEst: double.tryParse(row[5].toString()) ?? 0.0,
+      salaryHighEst: double.tryParse(row[6].toString()) ?? 0.0,
+      estimateSource: row[7].toString(),
+    );
+  }
 }
 
 class JobRepository {
@@ -36,24 +47,34 @@ class JobRepository {
   static final _firestore = FirebaseFirestore.instance;
   static final _auth = FirebaseAuth.instance;
 
-  Future<void> loadCsvData(String assetPath) async {
+  
+  Future<List<Job>> loadJobsFromCsv(String assetPath) async {
     final rawData = await rootBundle.loadString(assetPath);
    List<List<dynamic>> listData = csv.decode(rawData);
-
-    // Skip header row (index 0) and map to objects
-    _allJobs = listData.skip(1).map((row) {
-      return Job(
-        companyName: row[0].toString(),
-        companyRating: double.parse(row[1].toString()),
-        jobTitle: row[2].toString(),
-        jobLocation: row[3].toString(),
-        postAge: int.parse(row[4].toString()),
-        salaryLowEst: double.parse(row[5].toString()),
-        salaryHighEst: double.parse(row[6].toString()),
-        estimateSource: row[7].toString(),
-      );
-    }).toList();
+    
+    // Skip header row (index 0) and convert remaining rows to objects
+    _allJobs = listData.skip(1).map((row) => Job.fromCsvRow(row)).toList();
+    return _allJobs;
   }
+
+  // Future<void> loadCsvData(String assetPath) async {
+  //   final rawData = await rootBundle.loadString(assetPath);
+  //  List<List<dynamic>> listData = csv.decode(rawData);
+
+  //   // Skip header row (index 0) and map to objects
+  //   _allJobs = listData.skip(1).map((row) {
+  //     return Job(
+  //       companyName: row[0].toString(),
+  //       companyRating: double.parse(row[1].toString()),
+  //       jobTitle: row[2].toString(),
+  //       jobLocation: row[3].toString(),
+  //       postAge: int.parse(row[4].toString()),
+  //       salaryLowEst: double.parse(row[5].toString()),
+  //       salaryHighEst: double.parse(row[6].toString()),
+  //       estimateSource: row[7].toString(),
+  //     );
+  //   }).toList();
+  // }
 
   
     // static Future<void> updateCompletionStatus(int index, List<Job> currentJobs) async {

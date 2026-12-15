@@ -18,7 +18,7 @@ class JobSearchPresenter {
   Future<void> initializeCsv() async {
     _view.showLoading();
     try {
-      await _repository.loadCsvData('assets/salaries.csv');
+      await _repository.loadJobsFromCsv('assets/salaries.csv');
       onSearchQueryChanged(''); // Load initial full list
     } catch (e) {
       _view.showError('Failed to load CSV data.');
