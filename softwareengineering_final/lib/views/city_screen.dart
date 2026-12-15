@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../models/comparison_model.dart';
+import '../models/city_model.dart';
 import '../presenters/city_presenter.dart';
 import 'package:collection/collection.dart';
 
@@ -15,13 +15,13 @@ class _GroupListScreenState extends State<GroupListScreen>
   late GroupPresenterContract _presenter;
   bool _isLoading = false;
   String? _errorMessage;
-  Map<String, List<ProductItem>> _groupedItems = {};
+  Map<String, List<JobItem>> _groupedItems = {};
 
   @override
   void initState() {
     super.initState();
     // Initialize Presenter (In production, inject this via a locator/factory)
-    _presenter = GroupPresenter(this, ProductRepository());
+    _presenter = GroupPresenter(this, JobRepository());
     _presenter.loadAndGroupItems();
   }
 
@@ -37,7 +37,7 @@ class _GroupListScreenState extends State<GroupListScreen>
   void showError(String message) => setState(() => _errorMessage = message);
 
   @override
-  void showGroups(Map<String, List<ProductItem>> groupedItems) {
+  void showGroups(Map<String, List<JobItem>> groupedItems) {
     setState(() {
       _groupedItems = groupedItems;
       _errorMessage = null;
@@ -45,7 +45,7 @@ class _GroupListScreenState extends State<GroupListScreen>
   }
 
   @override
-  void navigateToDetail(String groupName, List<ProductItem> items) {
+  void navigateToDetail(String groupName, List<JobItem> items) {
     Navigator.push(
       context,
       MaterialPageRoute(
@@ -119,7 +119,7 @@ class _GroupListScreenState extends State<GroupListScreen>
 
 class GroupDetailScreen extends StatelessWidget {
   final String groupName;
-  final List<ProductItem> items;
+  final List<JobItem> items;
 
   const GroupDetailScreen({
     super.key,
