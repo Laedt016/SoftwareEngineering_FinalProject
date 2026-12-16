@@ -3,7 +3,7 @@ import 'home_screen.dart';
 import 'job_search_screen.dart';
 import 'profile_screen.dart';
 import 'city_screen.dart';
-import 'short_goal_screen.dart';
+import 'goal_navigation.dart';
 
 class MainNavigationScreen extends StatefulWidget {
   const MainNavigationScreen({super.key});
@@ -19,7 +19,7 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
     const HomeScreen(),
     const JobSearchScreen(),
     const GroupListScreen(),
-    const ShortGoalScreen(),
+    const GoalNavigationScreen(),
     ProfileScreen()
   ];
 
