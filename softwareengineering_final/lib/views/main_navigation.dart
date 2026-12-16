@@ -4,6 +4,7 @@ import 'job_search_screen.dart';
 import 'profile_screen.dart';
 import 'city_screen.dart';
 import 'goal_navigation.dart';
+import 'temp_goal_page.dart';
 
 class MainNavigationScreen extends StatefulWidget {
   const MainNavigationScreen({super.key});
@@ -20,6 +21,7 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
     const JobSearchScreen(),
     const GroupListScreen(),
     const GoalNavigationScreen(),
+    const CreateGoalScreen(), // This is the temporary goal creation screen
     ProfileScreen()
   ];
 
@@ -59,6 +61,10 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
           BottomNavigationBarItem(
             icon: Icon(Icons.person),
             label: 'Profile',
+          ),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.add),
+            label: 'Goal Creation',
           ),
         ],
       ),
