@@ -4,9 +4,11 @@ import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'views/main_navigation.dart';
 import 'views/login_screen.dart';
+import 'views/uploadCsvToFirestore.dart'; // Import the CSV upload screen
 
 
 void main() async {
+  // uploadCsvToFirestore(); // Call the CSV upload function
   WidgetsFlutterBinding.ensureInitialized();
   await Firebase.initializeApp();
   runApp(const HomeworkTrackerApp());

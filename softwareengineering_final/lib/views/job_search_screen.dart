@@ -47,7 +47,7 @@ class _JobSearchScreenState extends State<JobSearchScreen> implements JobSearchV
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('CSV Search')),
+      appBar: AppBar(title: const Text('Search Job Postings')),
       body: Column(
         children: [
           Padding(
