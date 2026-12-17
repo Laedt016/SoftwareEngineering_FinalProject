@@ -21,7 +21,6 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
     const JobSearchScreen(),
     const GroupListScreen(),
     const GoalNavigationScreen(),
-    const CreateGoalScreen(), // This is the temporary goal creation screen
     ProfileScreen()
   ];
 

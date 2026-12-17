@@ -3,20 +3,20 @@ import '../models/job_model.dart';
 
 class GroupDetailScreen extends StatelessWidget {
   final String listName;
-  final List<Job> items;
+  final List<Job> jobs;
 
   const GroupDetailScreen({
     super.key,
     required this.listName,
-    required this.items,
+    required this.jobs,
   });
 
   @override
   Widget build(BuildContext context) {
     return ListView.builder(
-        itemCount: items.length,
+        itemCount: jobs.length,
         itemBuilder: (context, index) {
-          final item = items[index];
+          final item = jobs[index];
           return ListTile(
           title: Text(item.jobTitle, style: TextStyle(fontWeight: FontWeight.bold)),
           subtitle: Padding(

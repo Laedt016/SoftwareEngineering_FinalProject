@@ -32,10 +32,12 @@ class JobSearchPresenter {
     
     // Map Model objects to primitive data so the View never touches the Model
     final viewData = results.map((job) => {
-      'leading': job.jobTitle,
-      'title': job.jobTitle,
-      'subtitle': job.companyName,
-      'trailing': job.companyRating.toString(),
+      'jobTitle': job.jobTitle,
+      'companyName': job.companyName,
+      'companyRating': job.companyRating.toString(),
+      'salaryLowEst': job.salaryLowEst.toStringAsFixed(0),
+      'salaryHighEst': job.salaryHighEst.toStringAsFixed(0),
+      'postAge': job.postAge.toString(),
     }).toList();
 
     _view.updateResults(viewData);

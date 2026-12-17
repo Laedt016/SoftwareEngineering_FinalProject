@@ -72,7 +72,7 @@ class _JobSearchScreenState extends State<JobSearchScreen> implements JobSearchV
     if (_errorMessage != null) return Center(child: Text(_errorMessage!));
     if (_jobs.isEmpty) return const Center(child: Text('No matching jobs found.'));
 
-    return GroupDetailScreen(listName: 'Search Results', items: _jobs.map((job) => Job.fromMap(job)).toList());
+    return GroupDetailScreen(listName: 'Search Results', jobs: _jobs);
     // return ListView.builder(
     //   itemCount: _jobs.length,
     //   itemBuilder: (context, index) {
@@ -86,4 +86,61 @@ class _JobSearchScreenState extends State<JobSearchScreen> implements JobSearchV
     //   },
     // );
   }
+}
+
+class GroupDetailScreen extends StatelessWidget {
+  final String listName;
+  final List<Map<String, String>> jobs;
+
+  const GroupDetailScreen({
+    super.key,
+    required this.listName,
+    required this.jobs,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return ListView.builder(
+        itemCount: jobs.length,
+        itemBuilder: (context, index) {
+          final item = jobs[index];
+          return ListTile(
+          title: Text(item['jobTitle'] ?? '', 
+          style: TextStyle(fontWeight: FontWeight.bold)),
+          subtitle: Padding(
+            padding: const EdgeInsets.only(top: 2.0),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch, // Makes boxes full-width
+              children: [
+                // _buildInfoBox('Company Rating: ${item.companyName}, ★${item.companyRating}', 14),
+                // const SizedBox(height: 6), // Space between boxes
+                _buildInfoBox(item['companyName'] ?? '', 16, true),
+                _buildInfoBox('Company Rating: ${item['companyRating'] ?? ''} ★', 14, false),
+                _buildInfoBox('Salary: \$${item['salaryLowEst'] ?? ''}K - \$${item['salaryHighEst'] ?? ''}K', 14, false),
+                _buildInfoBox('Posted ${item['postAge'] ?? ''} days ago', 14, false),
+              ],
+            ),
+          ),
+
+            // subtitle: Text('Avg Salary: ${item.salaryMedianEst.toStringAsFixed(2)}'),
+          );
+        },
+      );
+  }
+Widget _buildInfoBox(String text, double fontSize, bool isBold) {
+  return Container(
+    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 1),
+    decoration: BoxDecoration(
+      borderRadius: BorderRadius.circular(6),
+    ),
+    child: Text(
+      text, 
+      style: TextStyle(
+        color: isBold ? Colors.black87 : null, // Text color
+        fontSize: fontSize, 
+        fontWeight: isBold ? FontWeight.bold : FontWeight.normal
+      )
+    ),
+  );
+}
 }
