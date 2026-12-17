@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../presenters/long_goals_presenter.dart';
 import '../widgets/add_fab.dart';
 import 'package:intl/intl.dart';
+import 'temp_goal_page.dart';
 
 class LongGoalScreen extends StatefulWidget {
   const LongGoalScreen({super.key});
@@ -258,7 +259,8 @@ class _LongGoalScreenState extends State<LongGoalScreen> {
                 );
               },
             ),
-      floatingActionButton: AddFAB(onPressed: _showAddGoalDialog),
+      // floatingActionButton: AddFAB(onPressed: _showAddGoalDialog),
+      floatingActionButton: AddFAB(onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (context) => const CreateGoalScreen()))),
     );
   }
 }

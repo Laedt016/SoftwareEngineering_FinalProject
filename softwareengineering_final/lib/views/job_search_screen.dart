@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import '../presenters/job_presenter.dart';
+import '../widgets/job_display.dart';
+import '../models/job_model.dart';
 
 class JobSearchScreen extends StatefulWidget {
   const JobSearchScreen({super.key});
@@ -70,17 +72,18 @@ class _JobSearchScreenState extends State<JobSearchScreen> implements JobSearchV
     if (_errorMessage != null) return Center(child: Text(_errorMessage!));
     if (_jobs.isEmpty) return const Center(child: Text('No matching jobs found.'));
 
-    return ListView.builder(
-      itemCount: _jobs.length,
-      itemBuilder: (context, index) {
-        final job = _jobs[index];
-        return ListTile(
-          leading: CircleAvatar(child: Text(job['leading'] ?? '')),
-          title: Text(job['title'] ?? ''),
-          subtitle: Text(job['subtitle'] ?? ''),
-          trailing: Text(job['trailing'] ?? ''),
-        );
-      },
-    );
+    return GroupDetailScreen(listName: 'Search Results', items: _jobs.map((job) => Job.fromMap(job)).toList());
+    // return ListView.builder(
+    //   itemCount: _jobs.length,
+    //   itemBuilder: (context, index) {
+    //     final job = _jobs[index];
+    //     return ListTile(
+    //       leading: CircleAvatar(child: Text(job['leading'] ?? '')),
+    //       title: Text(job['title'] ?? ''),
+    //       subtitle: Text(job['subtitle'] ?? ''),
+    //       trailing: Text(job['trailing'] ?? ''),
+    //     );
+    //   },
+    // );
   }
 }

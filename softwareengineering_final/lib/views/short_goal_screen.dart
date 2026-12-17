@@ -141,7 +141,13 @@ class _ShortGoalScreenState extends State<ShortGoalScreen> {
               itemBuilder: (context, index) {
                 final shortGoal = shortGoals[index];
                 return CheckboxListTile(
-                  title: Text(shortGoal.goal),
+                  title: Text(
+                    shortGoal.goal,
+                    style: TextStyle(
+                      decoration: shortGoal.isCompleted ? TextDecoration.lineThrough : TextDecoration.none,
+                      color: shortGoal.isCompleted ? Colors.grey : Colors.black, // Optional: dim text when checked
+                    ),
+                  ),
                   // subtitle: Text('Course: ${shortGoal.courseName}'),
                   value: shortGoal.isCompleted,
                   onChanged: (_) async {

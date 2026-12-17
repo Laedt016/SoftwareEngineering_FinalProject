@@ -13,8 +13,8 @@ class _GoalNavigationScreenState extends State<GoalNavigationScreen> {
   int _selectedIndex = 0;
 
   final List<Widget> _screens = [
-    const LongGoalScreen(),
     const ShortGoalScreen(),
+    const LongGoalScreen(),
   ];
 
   void _onItemTapped(int index) {
